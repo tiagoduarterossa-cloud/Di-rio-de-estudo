@@ -33,6 +33,13 @@ Cada resumo tem:
 - **Teste**: por grupos (ligar, verdadeiro/falso, escolha múltipla, resposta escrita), com nível à escolha e nota só no fim. Na resposta escrita escreves, vês a resposta modelo e dizes se ficou certa, meio certa ou errada.
 - **Teste final**: as perguntas marcadas como finais (ou uma mistura de todos os níveis e tipos), com nota em %.
 
+### Quiz completo (todas as perguntas)
+Para cobrir a matéria toda, com cada facto perguntado de todas as maneiras (quem fez o quê e o que fez cada um, data ↔ acontecimento, termo ↔ definição…):
+1. "Novo resumo" > "Copiar pedido para quiz completo" e cola no Claude com as fotos. O Claude faz primeiro um inventário de todos os factos e depois as perguntas por partes (~50 cada).
+2. Cola a parte 1 com "Guardar em: Resumo novo".
+3. Escreve "continua" no Claude. Cola cada parte seguinte com "Guardar em: Juntar a: …" o mesmo resumo. As repetidas ficam de fora.
+4. No resumo, "Quiz completo" passa por todas as perguntas e guarda onde ficaste ("Continuar"). As que erras ficam em "Rever as erradas" até acertares.
+
 Os resultados ficam guardados. O `resumos-prontos.json` tem resumos já convertidos, que se carregam no separador Resumos.
 
 ## Calendário e notas

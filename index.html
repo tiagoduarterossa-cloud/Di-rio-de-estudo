@@ -271,8 +271,10 @@ details[open].panel summary::after{content:"▴"}
       <summary><h2>Novo resumo</h2></summary>
       <div class="sub-form">
         <p class="notas"><b>1.</b> Copia o pedido e cola-o numa conversa nova no Claude. Junta as fotos dos apontamentos (ou cola um resumo antigo, para o converter).</p>
-        <button class="btn ghost" type="button" id="btnPedido">Copiar pedido para o Claude</button>
+        <div class="chips"><button class="btn ghost" type="button" id="btnPedido">Copiar pedido para o Claude</button><button class="btn ghost" type="button" id="btnPedidoCompleto">Copiar pedido para quiz completo</button></div>
+        <p class="notas">O pedido para quiz completo pede <b>todas</b> as perguntas possíveis, por partes. Depois de colares cada parte aqui, escreve "continua" no Claude para teres a seguinte.</p>
         <p class="notas"><b>2.</b> Copia a resposta toda do Claude e cola-a aqui.</p>
+        <label for="rJuntar">Guardar em<select id="rJuntar"><option value="">Resumo novo</option></select></label>
         <label for="rTexto">Resposta do Claude<textarea id="rTexto" rows="8" placeholder="{ &quot;titulo&quot;: ..., &quot;disciplina&quot;: ..., &quot;materia&quot;: ..., &quot;perguntas&quot;: [...] }"></textarea></label>
         <button class="btn" type="button" id="btnResumo">Guardar resumo</button>
       </div>
@@ -631,6 +633,47 @@ Regras:
 - Faz pelo menos 10 perguntas de escolha múltipla e 4 de verdadeiro ou falso em cada nível, 1 ou 2 de ligar (4 a 10 pares cada) e 6 a 10 de resposta escrita (níveis 2 e 3).
 - Marca com "final": true umas 15 perguntas, de todos os tipos e níveis, para o teste final.`;
 
+const PEDIDO_COMPLETO=`Quero um quiz COMPLETO para um teste do 8.º ano (Portugal), em português de Portugal. Objetivo: perguntar TUDO o que pode sair, sem deixar nenhum facto de fora, e cada facto de todas as maneiras possíveis. Não importa se forem 100, 250 ou mais perguntas.
+A matéria está nas fotos que junto (apontamentos do professor, caderno ou manual) ou no texto/artefacto que colo a seguir. Usa só essa matéria e não inventes.
+
+COMO FAZER
+1. Na PARTE 1, antes do bloco de código, escreve um INVENTÁRIO numerado de todos os factos da matéria, um por linha, sem saltar nada: cada pessoa (cientista, rei, navegador, autor…) e o que fez/descobriu/disse; cada data e o acontecimento; cada conceito e a sua definição; cada elemento de cada lista ou classificação; cada linha e coluna de cada tabela; cada causa, consequência, vantagem e desvantagem; cada etapa de cada processo; cada exemplo, valor, unidade, fórmula, local e característica.
+2. Depois percorre o inventário POR ORDEM e faz as perguntas, cerca de 50 por parte. Começa no item 1.
+3. No fim de cada parte, fora do bloco de código, escreve: "Parte X de Y · itens A–B de N".
+4. Quando eu escrever "continua", fazes a parte seguinte a partir do item onde paraste, sem repetir perguntas. Na última parte confirma: "Todos os N itens do inventário foram perguntados" (ou diz quais faltam e faz-los).
+
+REGRAS DE COBERTURA (obrigatórias)
+- Cada item do inventário tem pelo menos 2 perguntas, em sentidos diferentes.
+- Pessoas: "Quem fez/descobriu/defendeu X?" E "O que fez/descobriu/defendeu [pessoa]?". Faz isto para CADA pessoa, uma a uma, e no fim um "ligar" pessoas ↔ feitos.
+- Datas: data → acontecimento E acontecimento → data, para cada data, e um "ligar" datas ↔ acontecimentos.
+- Conceitos: definição → termo E termo → definição, para cada conceito.
+- Listas e classificações: uma pergunta por elemento, mais "Qual destes NÃO é…?" e "Quantos/quais são…?".
+- Tabelas e comparações: uma pergunta por cada linha da tabela, mais verdadeiro ou falso que troquem os dados entre colunas (rasteiras).
+- Causas e consequências: "Porque é que…?" E "Qual foi a consequência de…?".
+- Processos: ordem das etapas (ligar ou escolha) e o que acontece em cada etapa.
+- Inclui rasteiras típicas de teste: datas e nomes parecidos, afirmações quase certas, trocas entre conceitos.
+
+FORMATO: cada parte tem SÓ UM bloco de código JSON (sem artefacto) assim:
+
+\`\`\`json
+{
+  "titulo": "Título curto da matéria (igual em todas as partes)",
+  "disciplina": "Nome da disciplina",
+  "tema": "Unidade ou capítulo (opcional)",
+  "materia": "Só na parte 1: a matéria completa e organizada (## e ### para títulos, - para tópicos, **negrito**, tabelas em markdown). Nas outras partes: vazio.",
+  "perguntas": [
+    {"tipo": "escolha", "nivel": 1, "p": "Pergunta?", "opcoes": ["A", "B", "C", "D"], "certa": 1, "explicacao": "Porque é que a certa é a certa."},
+    {"tipo": "vf", "nivel": 2, "p": "Afirmação.", "certa": false, "explicacao": "Falso: correção."},
+    {"tipo": "ligar", "nivel": 2, "p": "Liga cada cientista à sua descoberta.", "pares": [["esquerda", "direita"]]},
+    {"tipo": "escrita", "nivel": 3, "p": "Pergunta de desenvolvimento.", "r": "Resposta modelo completa."}
+  ]
+}
+\`\`\`
+
+- "certa" na escolha é a posição da opção certa, a contar do 0. As opções vão ser baralhadas: não uses "todas as anteriores", "nenhuma das anteriores" nem nada que dependa da ordem.
+- Níveis: 1 = fácil (datas, nomes, definições), 2 = médio (relacionar, causas e consequências), 3 = difícil (comparar, justificar, rasteiras, desenvolvimento).
+- Marca com "final": true umas 3 perguntas por parte, das mais importantes.`;
+
 const tipoDe=q=>q.tipo||(q.pares?"ligar":q.opcoes?"escolha":typeof q.certa==="boolean"?"vf":"escrita");
 const nivelDe=q=>[1,2,3].includes(+q.nivel)?+q.nivel:(tipoDe(q)==="escrita"?3:tipoDe(q)==="ligar"?2:1);
 function validaPergunta(q){
@@ -643,7 +686,9 @@ function validaPergunta(q){
   return null;
 }
 function lerResumo(txt){
-  // 1) JSON (formato novo)
+  // 1) JSON (formato novo). Se houver um bloco ```json, usa só esse (ignora o inventário e o texto à volta)
+  const bloco=txt.match(/```(?:json)?\s*([\s\S]*?)```/);
+  if(bloco&&bloco[1].includes("{"))txt=bloco[1];
   const i=txt.indexOf("{"),j=txt.lastIndexOf("}");
   if(i>=0&&j>i){
     try{
@@ -702,6 +747,9 @@ let prontos=null;
 fetch("resumos-prontos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(l=>{prontos=l;render()}).catch(()=>{prontos=[]});
 const prontosEmFalta=()=>(prontos||[]).filter(p=>!resumos.some(x=>norm(x.titulo)===norm(p.titulo)&&norm(x.disciplina)===norm(p.disciplina)));
 function renderResumos(){
+  const jv=$("rJuntar").value;
+  $("rJuntar").innerHTML=`<option value="">Resumo novo</option>`+[...resumos].sort((a,b)=>String(b.criado).localeCompare(String(a.criado))).map(x=>`<option value="${x.id}">Juntar a: ${esc(x.disciplina)} · ${esc(x.titulo)} (${x.perguntas.length})</option>`).join("");
+  $("rJuntar").value=resumos.some(x=>x.id===jv)?jv:"";
   const falta=db?prontosEmFalta():[];
   $("carregarRes").hidden=!falta.length;
   $("carregarResTxt").textContent=falta.map(p=>`${p.disciplina}: ${p.titulo} (${p.perguntas.length} perguntas)`).join(" · ");
@@ -716,7 +764,8 @@ function renderResumos(){
     return `<li><div class="top"><span class="tag">${esc(x.disciplina)}${x.tema?` · ${esc(x.tema)}`:""}</span><span class="date">${x.perguntas.length} perguntas</span></div>
       <span class="materia">${esc(x.titulo)}</span>
       ${ult?`<span class="notas">Último: ${esc(ult.modo==="final"?"teste final":ult.modo)}${ult.nivel?` ${esc(NIVEIS[ult.nivel]||"tudo").toLowerCase()}`:""} ${pct(ult)}%${fin&&fin!==ult?` · teste final ${pct(fin)}%`:""}</span>`:""}
-      <div class="chips"><button class="btn small ghost" data-ler="${x.id}">Matéria</button><button class="btn small" data-quiz="${x.id}">Quiz</button><button class="btn small ghost" data-teste="${x.id}">Teste</button><button class="btn small ghost" data-final="${x.id}">Teste final</button>${del}</div></li>`}).join("")
+      ${x.completo&&x.completo.ordem?`<span class="notas">Quiz completo: ${Math.min(x.completo.i,x.perguntas.length)} de ${x.perguntas.length} feitas${(x.completo.erradas||[]).length?` · ${x.completo.erradas.length} por rever`:""}</span>`:""}
+      <div class="chips"><button class="btn small ghost" data-ler="${x.id}">Matéria</button><button class="btn small" data-quiz="${x.id}">Quiz</button><button class="btn small" data-completo="${x.id}">Quiz completo</button><button class="btn small ghost" data-teste="${x.id}">Teste</button><button class="btn small ghost" data-final="${x.id}">Teste final</button>${del}</div></li>`}).join("")
     :`<p class="empty">${resumos.length?"Sem resumos nesta disciplina.":"Ainda não há resumos. Abre \"Novo resumo\" e segue os 2 passos."}</p>`;
 }
 
@@ -743,10 +792,43 @@ function escolherPerguntas(x,modo,nivel){
 }
 
 // Ecrã do resumo: matéria, escolha de nível, perguntas, resultado
+// Quiz completo: todas as perguntas, com o progresso guardado no resumo (completo: {ordem, i, erradas})
+const comIndice=(x,k)=>({...baralharOpcoes(x.perguntas[k]),_k:k});
+function abrirCompleto(x,acao){
+  const c=x.completo||{}, n=x.perguntas.length;
+  if(acao==="erradas"){
+    const ks=(c.erradas||[]).filter(k=>k<n);
+    quiz={x,modo:"erradas",qs:baralhar(ks).map(k=>comIndice(x,k)),i:0,pontos:0,antes:0,resp:null,erros:[]};
+    return;
+  }
+  let ordem=Array.isArray(c.ordem)?c.ordem.filter(k=>k<n):null, i=c.i||0;
+  if(acao==="novo"||!ordem){ordem=baralhar([...Array(n).keys()]);i=0}
+  else{const em=new Set(ordem),faltam=[...Array(n).keys()].filter(k=>!em.has(k));if(faltam.length)ordem=[...ordem,...baralhar(faltam)]} // perguntas juntadas depois
+  quiz={x,modo:"completo",ordemCompleta:ordem,qs:ordem.map(k=>comIndice(x,k)),i:Math.min(i,ordem.length),pontos:0,antes:0,resp:null,erros:[]};
+  if(acao==="novo")guardarCompleto({ordem,i:0,erradas:c.erradas||[]});
+}
+async function guardarCompleto(c){
+  quiz.x={...quiz.x,completo:c};
+  try{await db.doc("resumos/"+quiz.x.id).update({completo:c})}catch(e){}
+}
+// Depois de cada pergunta: guarda onde ficaste e atualiza as erradas
+async function progressoCompleto(){
+  if(quiz.modo!=="completo"&&quiz.modo!=="erradas")return;
+  const q=quiz.qs[quiz.i],ganho=quiz.pontos-quiz.antes,c=quiz.x.completo||{};
+  const err=new Set(c.erradas||[]);if(ganho>=0.99)err.delete(q._k);else err.add(q._k);
+  await guardarCompleto({ordem:quiz.modo==="completo"?quiz.ordemCompleta:(c.ordem||[]),i:quiz.modo==="completo"?quiz.i+1:(c.i||0),erradas:[...err]});
+}
+
 function abrirResumo(id,modo,nivel){
   const x=resumos.find(y=>y.id===id);if(!x)return;
   abrirTab("resumos");
   if(modo==="ler")quiz={x,modo};
+  else if(modo==="completo"&&!nivel){
+    const c=x.completo;
+    if(c&&c.ordem&&(c.i<x.perguntas.length||(c.erradas||[]).length))quiz={x,modo,escolherCompleto:true};
+    else abrirCompleto(x,"novo");
+  }
+  else if(modo==="completo")abrirCompleto(x,nivel);
   else if((modo==="quiz"||modo==="teste")&&nivel===undefined)quiz={x,modo,escolher:true};
   else{
     const qs=perguntasDe(x,modo,nivel);
@@ -754,7 +836,8 @@ function abrirResumo(id,modo,nivel){
   }
   renderQuiz();$("quiz").scrollIntoView({behavior:"smooth",block:"start"});
 }
-const nomeModo=q=>q.modo==="final"?"Teste final":q.modo==="teste"?"Teste":"Quiz";
+const nomeModo=q=>({final:"Teste final",teste:"Teste",completo:"Quiz completo",erradas:"Rever as erradas"})[q.modo]||"Quiz";
+const imediatoDe=m=>m==="quiz"||m==="completo"||m==="erradas";
 function renderQuiz(){
   const el=$("quiz");
   if(!quiz){el.hidden=true;el.innerHTML="";return}
@@ -762,6 +845,13 @@ function renderQuiz(){
   const {x,modo}=quiz, fechar=`<button class="btn small ghost" data-fecharq="1">Fechar</button>`;
   const cab=extra=>`<div class="top"><span class="tag">${esc(x.disciplina)} · ${esc(x.titulo)}${extra?` · ${extra}`:""}</span>${fechar}</div>`;
   if(modo==="ler"){el.innerHTML=`${cab("")}<h2>${esc(x.titulo)}</h2>${resumoHTML(x.materia)}<div class="chips"><button class="btn" data-quiz="${x.id}">Quiz</button><button class="btn ghost" data-teste="${x.id}">Teste</button><button class="btn ghost" data-final="${x.id}">Teste final</button></div>`;return}
+  if(quiz.escolherCompleto){
+    const c=x.completo,n=x.perguntas.length,feitas=Math.min(c.i,n),err=(c.erradas||[]).length;
+    el.innerHTML=`${cab("Quiz completo")}<h2>Todas as ${n} perguntas</h2>
+      <p class="notas">Já fizeste ${feitas} de ${n}${err?` e tens ${err} ${err===1?"errada":"erradas"} para rever`:""}. O progresso fica guardado, podes parar quando quiseres.</p>
+      <div class="opcoes">${feitas<n?`<button class="btn" data-completoacao="continuar">Continuar · faltam ${n-feitas}</button>`:""}${err?`<button class="btn" data-completoacao="erradas">Rever as erradas · ${err}</button>`:""}<button class="btn" data-completoacao="novo">Começar de novo</button></div>`;
+    return;
+  }
   if(quiz.escolher){
     const conta=n=>perguntasDe(x,modo,n).length;
     const ops=[1,2,3].map(n=>({n,c:conta(n)})).filter(o=>o.c);
@@ -773,15 +863,16 @@ function renderQuiz(){
   const {qs,i}=quiz;
   if(!qs.length){el.innerHTML=`${cab(nomeModo(quiz))}<p class="empty">Não há perguntas deste tipo neste resumo.</p>`;return}
   if(i>=qs.length){
-    const pct=Math.round(100*quiz.pontos/qs.length), pts=(Math.round(quiz.pontos*10)/10).toLocaleString("pt-PT");
+    const pf=pontosFinais(), pct=Math.round(100*pf/qs.length), pts=(Math.round(pf*10)/10).toLocaleString("pt-PT");
     const revisao=quiz.erros.map(e=>`<li><span class="materia">${esc(e.q.p)}</span><span class="notas">${e.tua?`Respondeste: ${esc(e.tua)}<br>`:""}Certa: <b>${esc(e.certa)}</b>${e.q.explicacao?`<br>${esc(e.q.explicacao)}`:""}</span></li>`).join("");
     el.innerHTML=`${cab(nomeModo(quiz)+(quiz.nivel?` · ${NIVEIS[quiz.nivel]}`:""))}<h2>${pts} em ${qs.length} · ${pct}%</h2>
       <p class="notas">${pct>=90?"Excelente. Esta matéria está segura.":pct>=70?"Bom. Revê as que falhaste e repete daqui a uns dias.":pct>=50?"Ainda há falhas. Relê a matéria e faz outra vez amanhã.":"Esta matéria ainda não está. Lê a matéria com calma e volta a tentar."}</p>
+      ${(modo==="completo"||modo==="erradas")&&(x.completo&&(x.completo.erradas||[]).length)?`<p class="notas">Ficaram ${x.completo.erradas.length} perguntas para rever. Carrega em "Repetir" e escolhe "Rever as erradas".</p>`:""}
       ${revisao?`<h3>Para rever</h3><ul class="list">${revisao}</ul>`:""}
       <div class="chips"><button class="btn" data-repetir="1">Repetir</button><button class="btn ghost" data-ler="${x.id}">Ler a matéria</button></div>`;
     return;
   }
-  const q=qs[i],tipo=tipoDe(q),imediato=modo==="quiz",resp=quiz.resp;
+  const q=qs[i],tipo=tipoDe(q),imediato=imediatoDe(modo),resp=quiz.resp;
   const grupo=modo!=="quiz"?` · ${TIPOS[tipo]}`:"";
   const prog=`<div class="barra"><span style="width:${Math.round(100*i/qs.length)}%"></span></div>`;
   const seguinte=`<div class="chips"><button class="btn" data-seguinte="1">${i+1<qs.length?"Seguinte":"Ver resultado"}</button></div>`;
@@ -806,18 +897,21 @@ function renderQuiz(){
   }
   el.innerHTML=`${cab(`${nomeModo(quiz)}${quiz.nivel?` · ${NIVEIS[quiz.nivel]}`:""}${grupo}`)}${prog}<p class="count">${i+1} de ${qs.length} · ${NIVEIS[nivelDe(q)]}</p><h2>${esc(q.p)}</h2>${corpo}`;
 }
+// No quiz completo (que pode ser feito em vários dias) conta o total: todas menos as que ficaram por rever
+function pontosFinais(){return quiz.modo==="completo"?Math.max(0,quiz.qs.length-((quiz.x.completo||{}).erradas||[]).length):quiz.pontos}
 async function acabarQuiz(){
-  const {x,modo,qs,pontos,nivel}=quiz;
+  const {x,modo,qs,nivel}=quiz,pontos=pontosFinais();
   try{await db.doc("resumos/"+x.id).update({resultados:[...(x.resultados||[]),{data:hojeISO(),modo,nivel:nivel||0,acertos:Math.round(pontos*10)/10,total:qs.length}]})}catch(e){}
 }
-async function avancar(){quiz.i++;quiz.resp=null;quiz.ordem=null;quiz.texto="";if(quiz.i>=quiz.qs.length)await acabarQuiz();renderQuiz()}
+async function avancar(){await progressoCompleto();quiz.antes=quiz.pontos;quiz.i++;quiz.resp=null;quiz.ordem=null;quiz.texto="";if(quiz.i>=quiz.qs.length)await acabarQuiz();renderQuiz()}
 async function quizClique(t){
   if(!quiz)return false;
   if(t.dataset.fecharq){quiz=null;renderQuiz();return true}
+  if(t.dataset.completoacao&&quiz.escolherCompleto){abrirResumo(quiz.x.id,"completo",t.dataset.completoacao);return true}
   if(t.dataset.nivel!=null&&quiz.escolher){abrirResumo(quiz.x.id,quiz.modo,+t.dataset.nivel||0);return true}
-  if(t.dataset.repetir){abrirResumo(quiz.x.id,quiz.modo,quiz.modo==="final"?0:quiz.nivel);return true}
+  if(t.dataset.repetir){if(quiz.modo==="completo"||quiz.modo==="erradas")abrirResumo(quiz.x.id,"completo");else abrirResumo(quiz.x.id,quiz.modo,quiz.modo==="final"?0:quiz.nivel);return true}
   const q=quiz.qs&&quiz.qs[quiz.i];if(!q)return false;
-  const tipo=tipoDe(q),imediato=quiz.modo==="quiz";
+  const tipo=tipoDe(q),imediato=imediatoDe(quiz.modo);
   if(t.dataset.op!=null&&quiz.resp==null){
     const k=+t.dataset.op,certa=tipo==="vf"?(q.certa?0:1):q.certa,ops=tipo==="vf"?["Verdadeiro","Falso"]:q.opcoes;
     if(k===certa)quiz.pontos++;else quiz.erros.push({q,tua:ops[k],certa:ops[certa]});
@@ -893,6 +987,7 @@ document.addEventListener("click",async e=>{
     if(t.dataset.quiz){abrirResumo(t.dataset.quiz,"quiz");return}
     if(t.dataset.teste){abrirResumo(t.dataset.teste,"teste");return}
     if(t.dataset.final){abrirResumo(t.dataset.final,"final",0);return}
+    if(t.dataset.completo){abrirResumo(t.dataset.completo,"completo");return}
     if(t.dataset.askr){confirmar=t.dataset.askr;render();return}
     if(t.dataset.delr){if(quiz&&quiz.x.id===t.dataset.delr){quiz=null;renderQuiz()}await db.doc("resumos/"+t.dataset.delr).delete();confirmar=null;status("Resumo apagado.")}
     if(t.dataset.mes){const [a,m]=calMes.split("-").map(Number),d=new Date(a,m-1+ +t.dataset.mes,1);calMes=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`;calSel=null;renderCalendario();return}
@@ -971,14 +1066,33 @@ $("btnRes").addEventListener("click",async e=>{
   catch(err){status("Não consegui carregar os resumos.",true)}
   e.target.disabled=false;
 });
+$("btnPedidoCompleto").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(PEDIDO_COMPLETO);status("Pedido para quiz completo copiado. Cola-o no Claude com as fotos. Depois cola aqui cada parte.")}
+  catch(e){$("rTexto").value=PEDIDO_COMPLETO;$("rTexto").select();status("Não consegui copiar sozinho: o pedido está na caixa, copia-o daí.",true)}
+});
 $("btnResumo").addEventListener("click",async e=>{
   if(!db)return;
   const r=lerResumo($("rTexto").value);
+  const destino=resumos.find(x=>x.id===$("rJuntar").value);
+  if(destino){
+    // juntar as perguntas desta parte a um resumo que já existe (as repetidas ficam de fora)
+    if(!r.perguntas.length){status("Não encontrei perguntas válidas nesta parte. Copiaste o bloco todo, do { ao }?",true);return}
+    const ja=new Set(destino.perguntas.map(q=>norm(q.p))),novas=r.perguntas.filter(q=>!ja.has(norm(q.p))&&ja.add(norm(q.p)));
+    e.target.disabled=true;
+    try{
+      const upd={perguntas:[...destino.perguntas,...novas]};
+      if(!String(destino.materia||"").trim()&&r.materia)upd.materia=r.materia;
+      await db.doc("resumos/"+destino.id).update(upd);
+      $("rTexto").value="";
+      status(`Juntei ${novas.length} perguntas a "${destino.titulo}"${r.perguntas.length>novas.length?` (${r.perguntas.length-novas.length} repetidas ficaram de fora)`:""}. Agora tem ${upd.perguntas.length}. Escreve "continua" no Claude para a parte seguinte.`);
+    }catch(err){status("Não foi possível juntar as perguntas.",true)}
+    e.target.disabled=false;return;
+  }
   if(!r.titulo||!r.perguntas.length){status(!r.titulo?"Não encontrei o título. Copiaste a resposta toda do Claude, desde o { até ao }?":"Não encontrei perguntas válidas. Pede ao Claude para repetir no formato do pedido.",true);return}
   e.target.disabled=true;
   try{
     await db.collection("resumos").add({...r,disciplina:r.disciplina||"Sem disciplina",resultados:[],criado:new Date().toISOString()});
-    $("rTexto").value="";$("novoResumo").open=false;status(`Resumo guardado com ${r.perguntas.length} perguntas.`);
+    $("rTexto").value="";status(`Resumo guardado com ${r.perguntas.length} perguntas. Se for um quiz completo, escolhe-o em "Guardar em" antes de colares a parte seguinte.`);
   }catch(err){status("Não foi possível guardar o resumo.",true)}
   e.target.disabled=false;
 });
