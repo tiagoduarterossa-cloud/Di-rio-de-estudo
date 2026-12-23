@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Diário de Estudo</title>
+<meta name="claude:search" content="App de estudo em português: manuais, registo do que se estudou em cada dia, testes, horário e revisões a 1, 7 e 30 dias. Tem resumos com quiz e testes e uma caixa de pesquisa. Fundo preto, coluna única com separadores.">
 <link rel="icon" href="logo.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="manifest" href="manifest.json?v=2">
@@ -989,6 +990,8 @@ document.addEventListener("click",e=>{
   const img=e.target.closest("img[data-foto]");
   if(img&&img.src){const v=$("verFoto");v.querySelector("img").src=img.src;v.hidden=false}
 });
+// Fotos que ficaram noutro sítio (por ex. vindas de uma cópia, que só leva o texto): esconde a imagem partida
+document.addEventListener("error",e=>{if(e.target.matches&&e.target.matches("img[data-foto]"))e.target.style.display="none"},true);
 $("verFoto").addEventListener("click",()=>$("verFoto").hidden=true);
 
 document.addEventListener("click",async e=>{
@@ -1304,6 +1307,7 @@ abrirBD({pedirLogin}).then(base=>{
     $("contaInfo").textContent=`Os teus dados estão guardados online, na conta ${db.email}. Podes abrir a app no telemóvel e no PC com o mesmo email. A cópia continua a dar jeito de vez em quando.`;
     $("btnSair").hidden=false;$("btnSair").onclick=()=>db.sair();
   }
+  if(db.tipo==="claude")$("contaInfo").textContent="Os teus dados estão guardados na tua conta Claude. Abre esta página no telemóvel ou no PC com a mesma conta e vês tudo igual. Se vens da app antiga, importa aqui a cópia que descarregaste lá.";
   const ord=(a,b)=>(a.disciplina+a.titulo).localeCompare(b.disciplina+b.titulo,"pt");
   db.collection("manuais").onSnapshot(s=>{manuais=s.docs.map(d=>({id:d.id,...d.data()})).sort(ord);render()});
   db.collection("testes").onSnapshot(s=>{testes=s.docs.map(d=>({id:d.id,...d.data()}));render()});
@@ -1332,7 +1336,12 @@ $("btnTes").addEventListener("click",e=>carregarFicheiro(e.target,"testes.json",
 $("btnMan").addEventListener("click",e=>carregarFicheiro(e.target,"manuais.json","manuais",()=>manuais.length,n=>`Manuais carregados: ${n}.`));
 
 // Cópia de segurança: os dados vivem só neste browser
-$("btnExport").addEventListener("click",()=>{
+$("btnExport").addEventListener("click",async()=>{
+  if(db.descarregar){
+    try{await db.descarregar(`diario-estudo-${hojeISO()}.json`,db.exportJSON());status("Cópia de segurança descarregada.")}
+    catch(e){status("A cópia não foi descarregada.",true)}
+    return;
+  }
   const blob=new Blob([db.exportJSON()],{type:"application/json"});
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`diario-estudo-${hojeISO()}.json`;a.click();URL.revokeObjectURL(a.href);
   status("Cópia de segurança descarregada.");

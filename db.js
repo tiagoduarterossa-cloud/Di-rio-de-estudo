@@ -124,9 +124,59 @@ function criarNuvemDB(sb, user) {
   };
 }
 
+// Versão privada: a app publicada como página no Claude. Os dados ficam na base de dados dessa página,
+// na conta de quem a tem, e aparecem em todos os dispositivos com a mesma conta. Fotos em assets.
+async function criarClaudeDB() {
+  const base = await window.claude.use("db");
+  if (!base) throw new Error("Não consegui abrir os teus dados. Confirma que entraste na tua conta Claude e abre a página outra vez.");
+  const [assets, downloads] = await Promise.all([window.claude.use("assets"), window.claude.use("downloads")]);
+  const data = {};
+  const guardarCopia = (col, snap) => { data[col] = {}; snap.docs.forEach(d => { data[col][d.id] = d.data(); }); };
+  return {
+    tipo: "claude",
+    fotos: {
+      async guardar(blob) { if (!assets) throw { code: "sem fotos" }; return (await assets.upload(blob)).id; },
+      async url(id) { return "/_blob/" + id; },
+      async apagar(id) { if (assets) await assets.delete(id); },
+    },
+    collection(col) {
+      return {
+        async add(body) { const ref = await base.collection(col).add(body); return { id: ref.id }; },
+        onSnapshot(next, erro) { return base.collection(col).onSnapshot(snap => { guardarCopia(col, snap); next(snap); }, erro); },
+      };
+    },
+    doc: path => base.doc(path),
+    temDados() { return Object.values(data).some(c => Object.keys(c).length); },
+    exportJSON() { return JSON.stringify(data, null, 2); },
+    async descarregar(filename, texto) { if (!downloads) throw { code: "sem downloads" }; await downloads.save({ filename, data: texto }); },
+    // Junta os dados do ficheiro aos que já cá estão (não apaga nada)
+    async importJSON(text) {
+      const d = JSON.parse(text); if (typeof d !== "object" || !d || Array.isArray(d)) throw new Error("Ficheiro inválido");
+      // O que já vem carregado (horário, manuais, testes, resumos) não fica repetido: a cópia escreve por cima do igual
+      const chaves = {
+        manuais: x => x.disciplina + "|" + x.titulo, resumos: x => x.disciplina + "|" + x.titulo,
+        horario: x => x.dia + "|" + x.inicio, testes: x => x.data + "|" + x.disciplina + "|" + x.tipo,
+      };
+      const troca = {}; // id do manual na cópia -> id do manual que já cá está
+      for (const col of Object.keys(d).sort((a, b) => (b === "manuais") - (a === "manuais"))) {
+        const chave = chaves[col], ja = {};
+        if (chave) for (const id in data[col] || {}) ja[chave(data[col][id])] = id;
+        for (const id in d[col] || {}) {
+          let corpo = d[col][id];
+          const destino = (chave && ja[chave(corpo)]) || id;
+          if (col === "manuais") troca[id] = destino;
+          if (corpo.manualId && troca[corpo.manualId]) corpo = { ...corpo, manualId: troca[corpo.manualId] };
+          await base.collection(col).doc(destino).set(corpo);
+        }
+      }
+    },
+  };
+}
+
 // Escolhe a base de dados. pedirLogin(enviar) é chamado quando é preciso entrar:
 // a app mostra o formulário e chama enviar(email), que manda o link de entrada para o email.
 async function abrirBD({ pedirLogin }) {
+  if (window.claude && window.claude.use) return criarClaudeDB(); // aqui nunca se usa o browser, para os dados não ficarem divididos
   const cfg = window.SUPABASE_CONFIG || {};
   if (!cfg.url || !cfg.chave) return LocalDB;
   if (location.protocol === "file:") throw new Error("Para usar a nuvem abre a app pelo link do GitHub Pages, não pelo ficheiro.");

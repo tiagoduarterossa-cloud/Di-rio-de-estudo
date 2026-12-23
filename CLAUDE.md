@@ -9,3 +9,4 @@
 - Depois de mudar o código, abre a página e confirma que adicionar, recarregar e apagar continuam a funcionar.
 - Pesquisa (`procurar()` no index.html): o índice faz-se à primeira pesquisa e apaga-se no `render()`. Cada título (`##`, `###`) da `materia` é um resultado; se tiver "(p. 241-245)" no fim, também se encontra pela página. Mantém esse formato nos resumos novos.
 - O repositório é público: nos resumos não copies textos, exercícios nem soluções dos manuais. Escreve por palavras próprias e indica a página.
+- A versão que o Tiago usa é a página privada no Claude (artefacto "Diário de Estudo"), publicada a partir destes ficheiros. `criarClaudeDB()` no db.js só corre lá. Nunca a tornes pública.

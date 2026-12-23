@@ -56,7 +56,9 @@ A caixa no topo procura na matéria, nas perguntas, no que estudaste, nos testes
 No separador Testes há um calendário do mês (testes, dias de estudo, faltas e dias em que estudaste; toca num dia para ver o que tem) e o painel "Notas e estudo": escreve a nota de cada teste (Editar), em menção (Fraco a Excelente) ou em percentagem, e vês quantas vezes estudaste essa disciplina nas duas semanas antes.
 
 ## Onde ficam os dados
-Há duas maneiras, e a app escolhe sozinha pelo `config.js`:
+Há três maneiras, e a app escolhe sozinha:
+
+0. **Na tua conta Claude** (página privada, a que deves usar). Só abre com a tua conta e os dados são os mesmos no telemóvel e no PC.
 
 1. **Só no browser** (o `config.js` está vazio). Os dados ficam no `localStorage`, com a chave `diario-estudo-v1`, só nesse browser e nesse computador. Se limpares os dados do browser, perdes tudo, por isso usa "Descarregar cópia" no separador Manuais.
 2. **Online, no Supabase** (o `config.js` tem o URL e a chave). Entras com o email e vês os mesmos dados no telemóvel e no PC. Da primeira vez que entras, o que estava no browser vai sozinho para a conta.
