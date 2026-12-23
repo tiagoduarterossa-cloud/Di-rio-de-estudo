@@ -146,6 +146,16 @@ details[open].panel summary::after{content:"▴"}
 .barra span{display:block;height:100%;background:var(--accent)}
 .resposta{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 .count{font:500 .85rem var(--f-mono);color:var(--muted)}
+/* Pesquisa */
+.busca{position:relative}
+.busca input{padding-right:44px;border-radius:10px;background:var(--surface);min-height:46px}
+.busca input::-webkit-search-cancel-button{display:none}
+.busca .limpar{position:absolute;right:1px;top:1px;bottom:1px;width:44px;background:none;border:0;color:var(--muted);font:600 1.3rem var(--f-body);cursor:pointer}
+.res{background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer;display:grid;gap:4px;width:100%;min-width:0}
+.res:hover .materia{text-decoration:underline}
+.busca-res mark,.resumo-texto mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 2px}
+.resumo-texto .achado{outline:2px solid var(--mark);outline-offset:6px;border-radius:4px}
+.resumo-texto h3{scroll-margin-top:16px}
 </style>
 </head>
 <body>
@@ -155,6 +165,12 @@ details[open].panel summary::after{content:"▴"}
     <div class="marca"><img src="logo.svg?v=2" alt="" width="44" height="44"><h1>Diário de Estudo</h1></div>
     <p class="sub">Os teus manuais, o que estudaste em cada dia e o que tens para rever.</p>
   </header>
+
+  <div class="busca" role="search">
+    <input type="search" id="busca" aria-label="Procurar na app" placeholder="Procurar: matéria, autor, página…" autocomplete="off" enterkeyhint="search">
+    <button type="button" class="limpar" id="buscaLimpar" aria-label="Limpar a pesquisa" hidden>×</button>
+  </div>
+  <div class="panel busca-res" id="buscaRes" hidden></div>
 
   <nav class="tabs" role="tablist">
     <button role="tab" id="t-hoje" aria-selected="true" data-tab="hoje">Hoje</button>
@@ -455,6 +471,8 @@ function render(){
       ${s.notas?`<span class="notas">${esc(s.notas)}</span>`:""}${fotosHTML(s.fotos)}${s.falhas?`<span class="date">recomeçou ${fmt(s.base)} · ${s.falhas} ${s.falhas===1?"vez":"vezes"} sem me lembrar</span>`:""}<div class="top"><div class="chips">${chips}</div><div class="chips"><button class="btn small ghost" data-eds="${s.id}">Editar</button>${del}</div></div></li>`}).join("")
     :`<p class="empty">Sem registos ainda. Cada matéria que guardares no separador Hoje aparece aqui, por data.</p>`;
 
+  indiceBusca=null; // os dados mudaram: a próxima pesquisa refaz o índice
+  if(!$("buscaRes").hidden)renderBusca();
   renderAgenda();
   renderFaltas();
   carregarFotos();
@@ -723,7 +741,7 @@ const normResumo=x=>({...x,materia:x.materia??x.texto??"",perguntas:(x.perguntas
 
 // Texto da matéria: títulos, parágrafos, listas "- ", tabelas "| a | b |" e **negrito**
 function resumoHTML(t){
-  const neg=x=>esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+  const neg=x=>esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>");
   let html="",lista=false,tabela=null;
   const fechaLista=()=>{if(lista){html+="</ul>";lista=false}};
   const fechaTabela=()=>{if(tabela){html+=`<div class="tbl"><table>${tabela.map((r,k)=>`<tr>${r.map(c=>k===0?`<th>${neg(c)}</th>`:`<td>${neg(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;tabela=null}};
@@ -755,7 +773,7 @@ function renderResumos(){
   $("carregarResTxt").textContent=falta.map(p=>`${p.disciplina}: ${p.titulo} (${p.perguntas.length} perguntas)`).join(" · ");
   const discs=[...new Set(resumos.map(x=>x.disciplina))].sort((a,b)=>a.localeCompare(b,"pt"));
   const f=$("rFiltro").value;$("rFiltro").innerHTML=`<option value="">Todas</option>`+discs.map(d=>`<option value="${esc(d)}">${esc(d)}</option>`).join("");$("rFiltro").value=discs.includes(f)?f:"";
-  const lista=resumos.filter(x=>!$("rFiltro").value||x.disciplina===$("rFiltro").value).sort((a,b)=>String(b.criado).localeCompare(String(a.criado)));
+  const lista=resumos.filter(x=>!$("rFiltro").value||x.disciplina===$("rFiltro").value).sort((a,b)=>String(b.criado).slice(0,10).localeCompare(String(a.criado).slice(0,10))||a.titulo.localeCompare(b.titulo,"pt",{numeric:true}));
   $("rCount").textContent=`${lista.length} ${lista.length===1?"resumo":"resumos"}`;
   $("resList").innerHTML=lista.length?lista.map(x=>{
     const res=x.resultados||[],fin=[...res].reverse().find(r=>r.modo==="final"),ult=res[res.length-1];
@@ -1062,7 +1080,7 @@ $("btnPedido").addEventListener("click",async()=>{
 });
 $("btnRes").addEventListener("click",async e=>{
   if(!db)return;e.target.disabled=true;
-  try{const falta=prontosEmFalta();for(const p of falta)await db.collection("resumos").add({...p,resultados:[],criado:new Date().toISOString()});status(`Resumos carregados: ${falta.length}.`)}
+  try{const falta=prontosEmFalta(),agora=new Date().toISOString();for(const p of falta)await db.collection("resumos").add({...p,resultados:[],criado:agora});status(`Resumos carregados: ${falta.length}.`)}
   catch(err){status("Não consegui carregar os resumos.",true)}
   e.target.disabled=false;
 });
@@ -1134,6 +1152,138 @@ $("formAula").addEventListener("submit",async e=>{
   catch(err){status("Não foi possível guardar ("+((err&&err.code)||"erro")+").",true)}
 });
 $("sManual").addEventListener("change",()=>{const m=manuais.find(x=>x.id===$("sManual").value);if(m)$("sDisc").value=m.disciplina});
+
+// ---------- Pesquisa ----------
+// Procura nos resumos (secção a secção), perguntas, registos, testes e manuais. Não liga a acentos nem maiúsculas.
+// Também procura nos resumos prontos que ainda não carregaste: ao abrir um, a app guarda-o primeiro.
+const semAcento=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const SINONIMOS={cd:"complemento direto",ci:"complemento indireto",didascalia:"didascalias",indicacao:"didascalias",protagonista:"principal",desenlace:"desfecho",lide:"lead",figuras:"recursos",figura:"recursos"};
+const VAZIAS=new Set(["a","o","e","as","os","de","da","do","das","dos","um","uma","em","no","na","que","para","com","se","é","qual","quais","como"].map(semAcento));
+const textoLimpo=t=>String(t||"").replace(/^\|[\s:|-]+\|$/gm,"").replace(/^#+\s*/gm,"").replace(/\*+/g,"").replace(/^\s*[-•]\s+/gm,"").replace(/^\s*\||\|\s*$/gm,"").replace(/[ \t]*\|[ \t]*/g," · ").split("\n").map(l=>l.trim().replace(/^· | ·$/g,"")).filter(Boolean).join(" · ");
+// Parte a matéria em secções, uma por título (a posição é a mesma dos títulos no ecrã)
+function seccoes(materia){
+  const out=[];let atual=null,pai="",k=-1;
+  String(materia||"").split("\n").forEach(l=>{
+    const m=l.trim().match(/^(#{1,4})\s+(.*)/);
+    if(m){k++;const t=m[2].replace(/\*/g,"");if(m[1].length<=2)pai=t;atual={k,titulo:t,pai:m[1].length>2?pai:"",texto:""};out.push(atual)}
+    else if(atual)atual.texto+=l+"\n";
+    else if(l.trim()){atual={k:-1,titulo:"",pai:"",texto:l+"\n"};out.push(atual)}
+  });
+  return out;
+}
+let indiceBusca=null;
+function fazerIndice(){
+  const it=[];
+  const junta=(grupo,titulo,texto,etiqueta,abrir)=>it.push({grupo,titulo,texto,etiqueta,abrir,nt:semAcento(titulo),nx:semAcento(etiqueta+" "+texto)});
+  [...resumos.map(x=>({x,id:x.id})),...prontosEmFalta().map(x=>({x,id:null}))].forEach(({x,id})=>{
+    const chave=id?{id}:{pronto:x.titulo,disc:x.disciplina};
+    seccoes(x.materia).forEach(s=>junta("Matéria",s.titulo||x.titulo,textoLimpo(s.texto),`${x.disciplina} · ${x.titulo}${s.pai?` · ${s.pai}`:""}`,{...chave,sec:s.k}));
+    x.perguntas.forEach(q=>{
+      const t=tipoDe(q),r=t==="escolha"?q.opcoes[q.certa]:t==="vf"?(q.certa?"Verdadeiro":"Falso"):t==="ligar"?q.pares.map(p=>p.join(" = ")).join("; "):q.r;
+      junta("Perguntas",q.p,`${r}${q.explicacao?` · ${q.explicacao}`:""}`,`${x.disciplina} · ${x.titulo}`,{...chave,sec:-1});
+    });
+  });
+  sessoes.forEach(s=>junta("O que estudaste",s.materia,[s.paginas?`p. ${s.paginas}`:"",s.notas].filter(Boolean).join(" · "),`${discOf(s)} · ${fmt(s.data)}`,{tab:"hist"}));
+  testes.forEach(t=>junta("Testes",`${t.tipo||"Teste"} de ${t.disciplina}`,t.materia||"",fmt(t.data),{tab:"testes"}));
+  manuais.forEach(m=>junta("Manuais",m.titulo,m.notas||"",m.disciplina,{tab:"manuais"}));
+  return it;
+}
+// Aceita uma letra trocada, a mais ou a menos (só em palavras com 5 letras ou mais)
+function quaseIgual(a,b){
+  if(Math.abs(a.length-b.length)>1)return false;
+  let i=0,j=0,erros=0;
+  while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++erros>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}
+  return erros+(a.length-i)+(b.length-j)<=1;
+}
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function pontosDe(x,p,aprox){
+  const ini=new RegExp("(^|[^a-z0-9])"+reEsc(p)),ct=ini.test(x.nt),cx=ini.test(x.nx);
+  if(ct)return 10+(new RegExp("(^|[^a-z0-9])"+reEsc(p)+"s?([^a-z0-9]|$)").test(x.nt)?4:0);
+  if(cx)return 3;
+  if(p.length>3){if(x.nt.includes(p))return 4;if(x.nx.includes(p))return 1}
+  if(aprox&&p.length>4){const v=t=>t.split(/[^a-z0-9]+/).some(w=>quaseIgual(w,p)||quaseIgual(w.slice(0,p.length),p));if(v(x.nt))return 5;if(v(x.nx))return 1}
+  return 0;
+}
+// "241", "p. 241" ou "página 241": secções que referem essa página do manual, no título ou no texto
+const paginaPedida=q=>{const m=q.match(/^(?:p|pp|pag|pagina)?\.?\s*(\d{1,3})$/);return m?+m[1]:null};
+const temPagina=(t,n)=>[...t.matchAll(/(\d{1,3})(?:\s*-\s*(\d{1,3}))?/g)].some(m=>n>=+m[1]&&n<=+(m[2]||m[1]));
+function procurar(q){
+  indiceBusca||=fazerIndice();
+  const n=semAcento(q).trim(),pag=paginaPedida(n);
+  if(pag){
+    const refere=t=>(t.match(/\(p\. [^)]*\)/g)||[]).some(r=>temPagina(r,pag));
+    return {palavras:[],lista:indiceBusca.filter(x=>x.grupo==="Matéria").map(x=>({x,s:refere(x.titulo)?2:refere(x.texto)?1:0})).filter(r=>r.s).sort((a,b)=>b.s-a.s)};
+  }
+  let ps=n.split(/[^a-z0-9]+/).filter(Boolean);
+  ps=ps.flatMap(p=>SINONIMOS[p]?SINONIMOS[p].split(" "):[p]);
+  const uteis=ps.filter(p=>!VAZIAS.has(p));if(uteis.length)ps=uteis;
+  if(!ps.length)return {palavras:[],lista:[]};
+  const frase=ps.join(" ");
+  const corre=aprox=>indiceBusca.map(x=>{
+    let s=0;for(const p of ps){const k=pontosDe(x,p,aprox);if(!k)return null;s+=k}
+    if(ps.length>1&&x.nt.includes(frase))s+=12;else if(ps.length>1&&x.nx.includes(frase))s+=4;
+    if(x.nt.startsWith(ps[0]))s+=3;
+    return {x,s};
+  }).filter(Boolean).sort((a,b)=>b.s-a.s);
+  let lista=corre(false),aprox=false;
+  if(!lista.length){lista=corre(true);aprox=lista.length>0}
+  return {palavras:ps,lista,aprox};
+}
+// Sublinha as palavras encontradas, mesmo que no texto tenham acento
+function marcar(t,palavras){
+  if(!palavras.length)return esc(t);
+  const n=[...t].map(c=>{const r=semAcento(c);return r.length===1?r:" "}).join(""),letras=[...t],liga=new Array(letras.length).fill(false);
+  palavras.forEach(p=>{let i=-1;while((i=n.indexOf(p,i+1))>=0)if(p.length>3||i===0||!/[a-z0-9]/.test(n[i-1]))for(let j=i;j<i+p.length;j++)liga[j]=true});
+  let h="",on=false;letras.forEach((c,i)=>{if(liga[i]!==on){h+=on?"</mark>":"<mark>";on=liga[i]}h+=esc(c)});
+  return h+(on?"</mark>":"");
+}
+function excerto(t,palavras){
+  const n=semAcento(t),fr=n.indexOf(palavras.join(" ")),pos=palavras.map(p=>n.indexOf(p)).filter(i=>i>=0),i=fr>=0?fr:pos.length?Math.min(...pos):0,a=i>60?t.lastIndexOf(" ",i-40)+1:0;
+  return (a?"… ":"")+t.slice(a,a+170).trim()+(t.length>a+170?" …":"");
+}
+let achados=[],verTudo=new Set();
+function renderBusca(){
+  const q=$("busca").value.trim(),el=$("buscaRes");
+  $("buscaLimpar").hidden=!q;
+  if(q.length<2){el.hidden=true;el.innerHTML="";return}
+  const {palavras,lista,aprox}=procurar(q);achados=lista.map(r=>r.x);
+  el.hidden=false;
+  if(!lista.length){el.innerHTML=`<p class="empty">Não encontrei "${esc(q)}". Experimenta uma palavra só, ou o número da página do manual.</p>`;return}
+  const grupos=["Matéria","Perguntas","O que estudaste","Testes","Manuais"].map(g=>({g,r:achados.map((x,i)=>({x,i})).filter(o=>o.x.grupo===g)})).filter(o=>o.r.length);
+  el.innerHTML=`<p class="count" role="status">${lista.length} ${lista.length===1?"resultado":"resultados"}${aprox?` parecidos com "${esc(q)}"`:""}</p>`+grupos.map(({g,r})=>{
+    const max=verTudo.has(g)?60:g==="Matéria"?6:4;
+    return `<h3>${g} · ${r.length}</h3><ul class="list">${r.slice(0,max).map(({x,i})=>`<li><button type="button" class="res" data-achado="${i}"><span class="tag">${esc(x.etiqueta)}</span><span class="materia">${marcar(x.titulo,palavras)}</span>${x.texto?`<span class="notas">${marcar(excerto(x.texto,palavras),palavras)}</span>`:""}</button></li>`).join("")}</ul>${r.length>max?`<button type="button" class="btn small ghost" data-vertudo="${g}">Ver mais ${Math.min(r.length,60)-max>0?Math.min(r.length,60)-max:""}</button>`:""}`}).join("");
+}
+async function abrirAchado(x){
+  const a=x.abrir;
+  if(a.tab){abrirTab(a.tab);if(a.tab==="hist"){$("hFiltro").value="";render()}$(a.tab).scrollIntoView({behavior:"smooth",block:"start"});return}
+  let id=a.id;
+  if(!id){ // resumo pronto que ainda não estava na app
+    const p=prontosEmFalta().find(y=>y.titulo===a.pronto&&y.disciplina===a.disc);
+    if(p)id=(await db.collection("resumos").add({...p,resultados:[],criado:new Date().toISOString()})).id;
+    else id=(resumos.find(y=>y.titulo===a.pronto&&y.disciplina===a.disc)||{}).id;
+    for(let t=0;t<30&&!resumos.some(y=>y.id===id);t++)await new Promise(r=>setTimeout(r,100));
+  }
+  abrirResumo(id,"ler");
+  const alvo=a.sec>=0?$("quiz").querySelectorAll(".resumo-texto h3")[a.sec]:null;
+  if(alvo){alvo.classList.add("achado");setTimeout(()=>alvo.scrollIntoView({behavior:"smooth",block:"start"}),60)}
+}
+let esperaBusca;
+$("busca").addEventListener("input",()=>{clearTimeout(esperaBusca);verTudo.clear();esperaBusca=setTimeout(renderBusca,120)});
+$("busca").addEventListener("keydown",e=>{
+  if(e.key==="Escape"){$("busca").value="";renderBusca()}
+  if(e.key==="Enter"){clearTimeout(esperaBusca);renderBusca();const b=$("buscaRes").querySelector(".res");if(b)b.focus()}
+});
+$("buscaLimpar").addEventListener("click",()=>{$("busca").value="";renderBusca();$("busca").focus()});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)){e.preventDefault();$("busca").focus()}});
+$("buscaRes").addEventListener("click",async e=>{
+  const v=e.target.closest("[data-vertudo]");if(v){verTudo.add(v.dataset.vertudo);renderBusca();return}
+  const b=e.target.closest("[data-achado]");if(!b||!db)return;
+  const x=achados[+b.dataset.achado];
+  $("buscaRes").hidden=true; // a pesquisa fica escrita: basta tocar na caixa para voltar aos resultados
+  try{await abrirAchado(x)}catch(err){status("Não consegui abrir esse resultado.",true)}
+});
+$("busca").addEventListener("focus",()=>{if($("busca").value.trim().length>1&&$("buscaRes").hidden)renderBusca()});
 
 render();
 // Formulário de entrada (só aparece quando o config.js tem os dados do Supabase)

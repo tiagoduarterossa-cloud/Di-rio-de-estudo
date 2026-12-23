@@ -42,6 +42,16 @@ Para cobrir a matéria toda, com cada facto perguntado de todas as maneiras (que
 
 Os resultados ficam guardados. O `resumos-prontos.json` tem resumos já convertidos, que se carregam no separador Resumos.
 
+## Português 8 (manual O Mundo em Palavras)
+O `resumos-prontos.json` traz 13 resumos com 206 perguntas: 8 dos capítulos do manual, 4 de gramática e escrita e 1 feito a partir do caderno (aulas dadas e pontos a treinar). Estão escritos por palavras próprias, com as páginas do manual ao lado de cada tema. Os textos do manual não estão aqui, lê-os no livro.
+
+## Pesquisa
+A caixa no topo procura na matéria, nas perguntas, no que estudaste, nos testes e nos manuais.
+- Não liga a acentos nem maiúsculas e desculpa uma letra trocada: "oracao concesiva" encontra as orações concessivas.
+- Escreve um número (`241` ou `p. 241`) para veres a matéria dessa página do manual.
+- Carrega num resultado para ir direto a essa parte do resumo. Se o resumo ainda não estava carregado, a app guarda-o nessa altura.
+- Atalhos no PC: `/` vai para a caixa, `Esc` limpa.
+
 ## Calendário e notas
 No separador Testes há um calendário do mês (testes, dias de estudo, faltas e dias em que estudaste; toca num dia para ver o que tem) e o painel "Notas e estudo": escreve a nota de cada teste (Editar), em menção (Fraco a Excelente) ou em percentagem, e vês quantas vezes estudaste essa disciplina nas duas semanas antes.
 

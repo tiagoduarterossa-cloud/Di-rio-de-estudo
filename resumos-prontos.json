@@ -628,5 +628,2848 @@
    }
   ],
   "origem": "apontamentos do professor"
+ },
+ {
+  "titulo": "1. Textos jornalísticos",
+  "disciplina": "Português",
+  "tema": "Cap. 1 · p. 18-35",
+  "materia": "## Os géneros jornalísticos (p. 286-287)\nDistinguem-se pela **finalidade**: uns querem informar, outros querem dar uma opinião.\n| Género | Finalidade | Como se reconhece |\n|---|---|---|\n| Notícia | informar | texto curto sobre um facto atual; o mais importante vem primeiro |\n| Reportagem | informar | o jornalista foi ao local: conta o que viu, ouviu e perguntou |\n| Entrevista | informar, dar a conhecer alguém | perguntas e respostas |\n| Comentário e crítica | dar opinião | descreve uma obra ou situação e aprecia-a |\n| Texto de opinião | dar opinião | defende um ponto de vista com argumentos |\n### Partes da notícia (p. 286)\n- **Título**: direto; pode ter antetítulo e subtítulo\n- **Lead** (primeiro parágrafo): Quem? O quê? Onde? Quando?\n- **Corpo**: Como? Porquê?\n### Partes da entrevista (p. 20-22, 286)\n- **Título**: diz quem é o entrevistado\n- **Introdução**: apresenta a pessoa e o motivo da conversa\n- **Corpo**: perguntas e respostas\n### Partes do texto de opinião e do comentário (p. 287)\n- **Introdução**: o tema (ou a obra) e o ponto de vista\n- **Desenvolvimento**: argumentos e exemplos\n- **Conclusão**: reforço da posição\n## Facto e opinião (p. 32-35)\n- **Facto**: pode ser confirmado. «O filme dura oito minutos.»\n- **Opinião**: é um juízo de quem fala. «O filme é comovente.»\n- Os adjetivos valorativos são uma pista, mas não chegam: «filme francês» tem adjetivo e é um facto.\n- **Pergunta retórica**: não espera resposta; serve para fazer o leitor pensar.\n## Os textos do capítulo\n### Entrevista a Joana Rosa (p. 20-23)\nAutora portuguesa de BD, conhecida por *The Mighty Gang*. Começou a história aos 15 anos, na escola secundária, com influência da manga e das séries de animação japonesas. Os heróis são adolescentes com poderes.\n### A sustentável travessia das ilhas Desertas (p. 24-27)\nReportagem na Madeira. Os jornalistas acompanham os vigilantes da Natureza e a bióloga Rosa Pires, que estuda o **lobo-marinho**, a foca mais rara do mundo. A colónia era de seis a oito animais em 1988 e cresceu com a proteção da área.\n### Migrants (p. 28-29)\nComentário a uma curta-metragem de animação. Uma ursa-polar e a cria perdem a casa por causa do degelo e são rejeitadas pelos ursos castanhos. É uma **alegoria** dos refugiados climáticos.\n### O desrespeito pelas gerações futuras (p. 30-32)\nTexto de opinião sobre o clima. A autora critica a falta de ação dos líderes e lembra que temos um dever para com quem ainda não nasceu.\n## Gramática deste capítulo\n- Tipos de frase, afirmativa e negativa (p. 23, 274)\n- Nome e adjetivo (p. 27, 231-236)\n- Determinante, incluindo o relativo **cujo** (p. 29, 237-238)\n- Quantificador universal e existencial, matéria nova (p. 33, 239-240)\n## Palavras que se confundem (p. 26)\n- **Emergir**: vir à superfície. **Imergir**: mergulhar.\n- Truque: **e** de exterior, **i** de interior. Serve também para emigrar (sair) e imigrar (entrar).",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "A que perguntas responde o lead de uma notícia?",
+    "opcoes": [
+     "Quem, o quê, onde e quando",
+     "Como, porquê, para quê e com quem",
+     "Quanto, qual, como e porquê",
+     "Quem, como, porquê e para onde"
+    ],
+    "certa": 0,
+    "explicacao": "O como e o porquê ficam para o corpo da notícia.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "O que distingue a reportagem da notícia?",
+    "opcoes": [
+     "É sempre mais curta e só tem título e lead",
+     "O jornalista esteve no local e conta o que testemunhou",
+     "Serve para o jornalista defender a sua posição",
+     "É feita só de perguntas e respostas"
+    ],
+    "certa": 1,
+    "explicacao": "A reportagem é jornalismo de terreno: mais longa, com descrições e testemunhos.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual destes géneros tem como finalidade dar uma opinião?",
+    "opcoes": [
+     "Notícia",
+     "Reportagem",
+     "Comentário",
+     "Entrevista"
+    ],
+    "certa": 2,
+    "explicacao": "Notícia, reportagem e entrevista são de finalidade informativa."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "«O livro tem trezentas páginas» é uma opinião.",
+    "certa": false,
+    "explicacao": "Falso: pode confirmar-se, por isso é um facto."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "Uma frase com adjetivo é sempre uma opinião.",
+    "certa": false,
+    "explicacao": "Falso: «carro vermelho» tem adjetivo e é um facto. Só os adjetivos valorativos indicam opinião.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque é que o filme Migrants é uma alegoria?",
+    "opcoes": [
+     "Porque foi feito em animação por estudantes",
+     "Porque usa ursos para falar de pessoas obrigadas a deixar a sua terra",
+     "Porque conta uma história verdadeira passada no Ártico",
+     "Porque termina de forma feliz e tem uma moral"
+    ],
+    "certa": 1,
+    "explicacao": "Alegoria: uma história representa outra realidade, neste caso os refugiados climáticos."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que animal é o centro da reportagem nas ilhas Desertas?",
+    "opcoes": [
+     "A baleia-azul",
+     "A tartaruga-comum",
+     "O lobo-marinho",
+     "O golfinho-roaz"
+    ],
+    "certa": 2,
+    "explicacao": "É a foca mais rara do mundo, estudada por Rosa Pires."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é a função de uma pergunta retórica num texto de opinião?",
+    "opcoes": [
+     "Pedir uma informação que o autor não tem",
+     "Introduzir a fala de um entrevistado",
+     "Mostrar que o autor não tem certezas",
+     "Levar o leitor a refletir, sem esperar resposta"
+    ],
+    "certa": 3,
+    "explicacao": "É uma estratégia argumentativa.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Vi um submarino ___ da água.» Que forma completa a frase?",
+    "opcoes": [
+     "emergir",
+     "imergir",
+     "imigrar",
+     "emigrar"
+    ],
+    "certa": 0,
+    "explicacao": "Emergir é vir à superfície."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Qual das frases está correta?",
+    "opcoes": [
+     "A autora cujos os livros li é portuguesa.",
+     "A autora cujos livros li é portuguesa.",
+     "A autora que os livros dela li é portuguesa.",
+     "A autora cuja livros li é portuguesa."
+    ],
+    "certa": 1,
+    "explicacao": "«Cujo» concorda com o nome que vem a seguir e nunca leva artigo.",
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada género à sua marca.",
+    "pares": [
+     [
+      "Notícia",
+      "texto curto que começa pelo essencial"
+     ],
+     [
+      "Reportagem",
+      "relato de quem esteve no local"
+     ],
+     [
+      "Entrevista",
+      "perguntas e respostas"
+     ],
+     [
+      "Comentário",
+      "descrição e apreciação de uma obra"
+     ],
+     [
+      "Texto de opinião",
+      "argumentos que defendem um ponto de vista"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Explica a diferença entre facto e opinião e dá um exemplo de cada um sobre um filme à tua escolha.",
+    "r": "Facto é o que se pode confirmar (ex.: o filme dura duas horas e estreou em 2020). Opinião é um juízo pessoal, com o qual se pode discordar (ex.: o filme é emocionante e bem realizado)."
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Escreve a estrutura de um texto de opinião sobre o uso do telemóvel na escola: introdução, dois argumentos com exemplo e conclusão.",
+    "r": "Introdução com o tema e a posição. Desenvolvimento com dois argumentos, cada um seguido de um exemplo (ex.: distrai nas aulas, porque chegam notificações; ajuda a pesquisar, por exemplo num trabalho). Conclusão que retoma a posição sem acrescentar argumentos novos. Deve ter conectores: em primeiro lugar, além disso, por isso, em suma.",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "2. Textos (auto)biográficos",
+  "disciplina": "Português",
+  "tema": "Cap. 2 · p. 36-67",
+  "materia": "## Biográfico ou autobiográfico? (p. 288-289)\n| Género | Quem conta | Marca | O que conta |\n|---|---|---|---|\n| Biografia | outra pessoa | 3.ª pessoa | a vida de alguém |\n| Autobiografia | o próprio | 1.ª pessoa | a sua vida |\n| Memória | o próprio | 1.ª pessoa | um ou mais episódios marcantes do passado |\n| Diário | o próprio | 1.ª pessoa, com data | o que vive e sente, com regularidade |\n- O diário pode ser **real** (Anne Frank) ou **ficcional** (uma personagem escreve).\n- A biografia segue normalmente a **ordem cronológica** e usa datas e lugares.\n## Carta de apresentação (p. 44-45)\nServe para nos candidatarmos a um curso ou a um trabalho. Ordem das partes:\n- nome e morada do **remetente** (quem escreve)\n- identificação do **destinatário** (quem recebe) e **assunto**\n- fórmula de saudação\n- **introdução**: quem sou e a que me candidato\n- **desenvolvimento**: experiência e motivação\n- **conclusão**: pedido e agradecimento\n- assinatura\n## Texto expositivo (p. 50)\nExplica um tema com clareza e objetividade, sem opinião. O exemplo do manual explica o relâmpago e o trovão: vemos primeiro a luz porque ela viaja muito mais depressa do que o som.\n## Os textos do capítulo\n### Maria Helena Vieira da Silva (p. 38-40)\nPintora portuguesa (Lisboa, 1908 – Paris, 1992). Experimentou música e escultura até perceber que se exprimia pela pintura. Foi para Paris em 1928 e casou com o pintor húngaro **Arpad Szenes**.\n### Rui Veloso (p. 41-43)\nNasceu em Lisboa em 1957 e cresceu no Porto. Apaixonado por blues, trabalhou com o letrista **Carlos Tê**. O álbum *Ar de Rock* marcou o rock português.\n### O mundo em que vivi, de Ilse Losa (p. 46-53)\nIlse Losa nasceu na Alemanha, numa família judia, e refugiou-se em Portugal em 1934. A narradora, **Rose**, conta a infância na aldeia dos avós, a mudança para casa dos pais e a juventude em Berlim, quando cresce o ódio aos judeus. No excerto, as **trovoadas de verão** assustam a mãe e as criadas, mas não o pai.\n### O coelho e os gigantes, de Mário de Carvalho (p. 54-56)\nMemória de infância. O narrador recorda as histórias de gigantes que o pai lhe contava e um coelho malhado que foi seu companheiro, até os pais o levarem para uma quinta. Em adulto, ainda sente tristeza e culpa.\n### Diário de Anne Frank (p. 58-61)\nAnne era uma jovem judia alemã que viveu escondida com a família no **Anexo**, em Amesterdão. Dirige-se ao diário como se fosse uma amiga, **Kitty**. Na entrada do manual (8 de novembro de 1943), uma campainha basta para a encher de medo.\n### Karateca: o trabalho de Ciências, de Ana Pessoa (p. 62-64)\nDiário ficcional de uma adolescente que observa uma mosca durante cinco minutos. Fala do **método científico**: observar, descrever, pôr hipóteses e interpretar. Tem humor.\n### O despertador, de Inês Barata Raposo (p. 66)\nA irmã mais nova queixa-se, com exagero e humor, do despertador da irmã mais velha.\n## Gramática deste capítulo\n- Pronome (p. 40, 241-245)\n- Sujeito, predicado e complementos (p. 49, 268-270)\n- Predicativo do sujeito (p. 57, 271)\n- Expressão de opinião, matéria nova (p. 57, 276)\n- Subclasses do verbo (p. 61, 246)\n- Tempos do indicativo (p. 64-65, 247-255)\n## Palavras que se confundem\n- **Quaisquer** é o plural de «qualquer»; **quais queres** é uma pergunta (p. 43)\n- **Ir de encontro a** = chocar com. **Ir ao encontro de** = aproximar-se, corresponder (p. 60)\n## Como citar um livro (p. 43)\nAutor, título em itálico, edição, local, editora, ano e páginas. Num site, acrescenta o endereço e a data em que o consultaste.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Em que pessoa se escreve normalmente uma biografia?",
+    "opcoes": [
+     "Na 3.ª pessoa",
+     "Na 1.ª pessoa do singular",
+     "Na 2.ª pessoa",
+     "Na 1.ª pessoa do plural"
+    ],
+    "certa": 0,
+    "explicacao": "Quem conta não é a pessoa de quem se fala.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que género regista vivências com regularidade e com data?",
+    "opcoes": [
+     "Memória",
+     "Diário",
+     "Biografia",
+     "Carta de apresentação"
+    ],
+    "certa": 1,
+    "explicacao": "A data em cada entrada é uma marca do diário."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é a diferença entre autobiografia e memória?",
+    "opcoes": [
+     "A memória é escrita por outra pessoa",
+     "A autobiografia é sempre inventada",
+     "A memória centra-se num ou em alguns episódios",
+     "A memória usa a 3.ª pessoa"
+    ],
+    "certa": 2,
+    "explicacao": "As duas são em 1.ª pessoa; muda o que é abrangido.",
+    "final": true
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "Um diário pode ser escrito por uma personagem inventada.",
+    "certa": true,
+    "explicacao": "Verdadeiro: é um diário ficcional, como o da rapariga karateca."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "A quem dirige Anne Frank as entradas do diário?",
+    "opcoes": [
+     "A Kitty, uma amiga imaginária",
+     "A Miep, que ajudava a família",
+     "À irmã mais velha",
+     "Ao pai"
+    ],
+    "certa": 0,
+    "explicacao": "Tratar o diário por «tu» aproxima-o da carta."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque é que o som da campainha assusta tanto Anne Frank?",
+    "opcoes": [
+     "Porque o Anexo ficava ao lado de uma escola",
+     "Porque podia significar que tinham descoberto o esconderijo",
+     "Porque anunciava bombardeamentos",
+     "Porque a impedia de escrever"
+    ],
+    "certa": 1,
+    "explicacao": "A família estava escondida da perseguição nazi aos judeus.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem é a narradora de O mundo em que vivi?",
+    "opcoes": [
+     "Ilse",
+     "Anne",
+     "Rose",
+     "Maria"
+    ],
+    "certa": 2,
+    "explicacao": "Ilse Losa é a autora; Rose é a personagem que narra."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque vemos o relâmpago antes de ouvirmos o trovão?",
+    "opcoes": [
+     "O trovão só começa depois de o relâmpago acabar",
+     "O som é travado pela chuva",
+     "Os olhos reagem mais depressa do que os ouvidos",
+     "A luz propaga-se muito mais depressa do que o som"
+    ],
+    "certa": 3,
+    "explicacao": "Os dois acontecem ao mesmo tempo, mas chegam-nos em momentos diferentes."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Esta solução vai ___ meus desejos.» Qual é a expressão correta, se a solução agrada?",
+    "opcoes": [
+     "ao encontro dos",
+     "de encontro aos",
+     "contra os",
+     "em encontro dos"
+    ],
+    "certa": 0,
+    "explicacao": "Ir de encontro a é chocar com, o contrário do que se quer dizer.",
+    "final": true
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "Na carta de apresentação, o destinatário é quem a escreve.",
+    "certa": false,
+    "explicacao": "Falso: quem escreve é o remetente."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual destas é uma etapa do método científico?",
+    "opcoes": [
+     "Dar uma opinião",
+     "Contar uma história",
+     "Pôr hipóteses",
+     "Decorar a definição"
+    ],
+    "certa": 2,
+    "explicacao": "Observar, descrever, pôr hipóteses e interpretar."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada autor ao texto.",
+    "pares": [
+     [
+      "Ilse Losa",
+      "O mundo em que vivi"
+     ],
+     [
+      "Mário de Carvalho",
+      "O coelho e os gigantes"
+     ],
+     [
+      "Anne Frank",
+      "Diário escrito no Anexo"
+     ],
+     [
+      "Ana Pessoa",
+      "Karateca: o trabalho de Ciências"
+     ],
+     [
+      "Inês Barata Raposo",
+      "O despertador"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Transforma em autobiografia: «A Marta nasceu em Évora. Desde pequena que gosta de nadar e hoje treina todos os dias com a sua equipa.»",
+    "r": "Nasci em Évora. Desde pequena que gosto de nadar e hoje treino todos os dias com a minha equipa. (Mudam os verbos e o possessivo para a 1.ª pessoa.)",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Porque é que o Diário de Anne Frank é um texto pessoal e, ao mesmo tempo, um documento histórico?",
+    "r": "É pessoal porque regista medos, sonhos e estados de espírito em 1.ª pessoa. É histórico porque testemunha como viviam os judeus escondidos durante a ocupação nazi e a Segunda Guerra Mundial."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "3. Narrativa: conceitos, «Saga» e «Natal»",
+  "disciplina": "Português",
+  "tema": "Cap. 3.1 · p. 68-88",
+  "materia": "## O texto narrativo (p. 290-291)\nUm **narrador** conta a **ação** vivida por **personagens**, num **espaço** e num **tempo**.\n### Ação (p. 290)\n- **Situação inicial**: apresenta personagens, lugar e tempo\n- **Peripécias**: algo muda e cria um problema\n- **Desfecho**: o problema resolve-se\n- Os acontecimentos podem surgir por **encadeamento** (uns a seguir aos outros), **encaixe** (uma história dentro de outra) ou **alternância**\n### Espaço (p. 290)\n- **Físico**: o lugar. **Social**: o ambiente e as condições de quem lá vive\n### Tempo (p. 290)\n- O narrador pode seguir a ordem cronológica, recuar ao passado ou antecipar o futuro\n### Personagens (p. 291)\n| Relevo | Papel |\n|---|---|\n| Principal ou protagonista | tem o papel mais importante |\n| Secundária | tem menos importância |\n| Figurante | ajuda a criar o ambiente |\n- Caracterização **física** (aspeto) ou **psicológica** (maneira de ser)\n- Caracterização **direta** (o texto diz) ou **indireta** (o leitor conclui pelo que a personagem faz)\n### Narrador (p. 291)\n- **Participante** (presente): entra na história, usa a 1.ª pessoa\n- **Não participante** (ausente): está fora da história, usa a 3.ª pessoa\n- Autor e narrador não são a mesma coisa\n### Modos de contar (p. 291)\n- **Narração**: a ação avança; pretérito perfeito\n- **Descrição**: mostra lugares e pessoas; pretérito imperfeito e adjetivos\n- **Diálogo**: as personagens falam entre si\n- **Monólogo**: a personagem fala consigo mesma\n## «Saga», de Sophia de Mello Breyner Andresen (p. 70-80, 87)\nUma **saga** é uma narrativa de origem escandinava com muitos incidentes.\n### Enredo\n- **Hans** vive na ilha de **Vig**, na Dinamarca, e sonha ser marinheiro\n- Uma tempestade faz naufragar o navio *Elseneur*; o pai, **Sören**, proíbe-o de ir para o mar\n- Hans foge num cargueiro inglês, o *Angus*, e chega a uma cidade desconhecida, que as pistas mostram ser o **Porto**\n- Está perdido e triste até ser acolhido por **Hoyle**, um inglês armador e negociante de vinhos\n- Escreve a pedir perdão, mas a mãe responde que o pai não o receberá\n- Torna-se rico e respeitado, mas nunca consegue regressar a Vig\n### Ideias principais\n- O conflito entre o sonho do filho e a autoridade do pai\n- O sucesso não apaga a saudade nem a culpa\n- O mar é atração e perigo; a tempestade lá fora acompanha a tensão dentro de casa\n## «Natal», de Miguel Torga (p. 81-85)\n### Enredo\n- **Garrinchas**, um pedinte de 75 anos, tenta chegar a pé à sua terra, **Lourosa**, para passar o Natal\n- Apanhado pela neve, abriga-se numa ermida\n- Sem lenha, usa a madeira do andor para fazer uma fogueira\n- Convida a imagem da Santa e do Menino para a ceia e ocupa ele o lugar de São José\n### Ideias principais\n- Mesmo pobre e só, partilha o que tem: é um **presépio diferente**\n- O divino torna-se humano e próximo\n- O narrador **não participa**, mas adota muitas vezes o olhar e a voz de Garrinchas, com ironia e linguagem **popular**\n- «Lourosa» é também um espaço social de pobreza\n## Gramática deste capítulo\n- Imperativo e vocativo (p. 73, 247, 268)\n- Advérbio e preposição (p. 77, 256-258)\n- Variedade social, matéria nova, e interjeição (p. 85, 227, 259)\n- Modo conjuntivo (p. 86, 247-255)\n## Palavras que se confundem (p. 76)\n- **Sob** = por baixo de. **Sobre** = por cima de, ou acerca de.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que nome se dá ao narrador que é personagem da história?",
+    "opcoes": [
+     "Participante",
+     "Não participante",
+     "Figurante",
+     "Secundário"
+    ],
+    "certa": 0,
+    "explicacao": "Usa normalmente a 1.ª pessoa.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Ela partilhou o lanche com quem não tinha.» Que caracterização é esta?",
+    "opcoes": [
+     "Direta, porque o narrador diz que é generosa",
+     "Indireta, porque concluímos pela ação que é generosa",
+     "Física, porque descreve o aspeto",
+     "Direta, porque é dita por outra personagem"
+    ],
+    "certa": 1,
+    "explicacao": "O leitor tira a conclusão a partir do comportamento.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Como se chama a parte da ação em que o problema se resolve?",
+    "opcoes": [
+     "Peripécia",
+     "Situação inicial",
+     "Desfecho",
+     "Encaixe"
+    ],
+    "certa": 2,
+    "explicacao": "Também se chama desenlace."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que tempo verbal domina na descrição?",
+    "opcoes": [
+     "Pretérito perfeito",
+     "Futuro",
+     "Condicional",
+     "Pretérito imperfeito"
+    ],
+    "certa": 3,
+    "explicacao": "O perfeito faz avançar a narração; o imperfeito descreve."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Em que ilha nasceu Hans?",
+    "opcoes": [
+     "Vig",
+     "Bugio",
+     "Elseneur",
+     "Angus"
+    ],
+    "certa": 0,
+    "explicacao": "Elseneur e Angus são nomes de navios."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque proíbe Sören o filho de ser marinheiro?",
+    "opcoes": [
+     "Porque quer que ele seja agricultor",
+     "Porque conhece a morte que o mar traz",
+     "Porque a família precisa de dinheiro",
+     "Porque Hans enjoa no mar"
+    ],
+    "certa": 1,
+    "explicacao": "A proibição vem depois do naufrágio do Elseneur.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem acolhe Hans na cidade desconhecida?",
+    "opcoes": [
+     "Sören",
+     "Garrinchas",
+     "Hoyle",
+     "Knud"
+    ],
+    "certa": 2,
+    "explicacao": "É um inglês que vive há muitos anos na cidade."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "Hans regressa a Vig como capitão e reconcilia-se com o pai.",
+    "certa": false,
+    "explicacao": "Falso: enriquece, mas nunca cumpre esse regresso.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Para onde ia Garrinchas?",
+    "opcoes": [
+     "Para Lourosa, a sua terra",
+     "Para o Porto, à procura de trabalho",
+     "Para uma feira em Loivos",
+     "Para casa de um filho"
+    ],
+    "certa": 0,
+    "explicacao": "Queria passar lá a noite de Natal."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Porque se fala de um presépio diferente no conto «Natal»?",
+    "opcoes": [
+     "Garrinchas constrói figuras com neve",
+     "Garrinchas junta-se à Santa e ao Menino e faz de São José",
+     "A ermida tinha um presépio de madeira",
+     "A aldeia representa o presépio ao vivo"
+    ],
+    "certa": 1,
+    "explicacao": "Humano e divino aproximam-se à volta da fogueira.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que registo de língua marca o conto «Natal»?",
+    "opcoes": [
+     "Científico",
+     "Formal e solene",
+     "Popular, próximo da oralidade",
+     "Estrangeirado"
+    ],
+    "certa": 2,
+    "explicacao": "Interjeições, expressões populares e frases curtas aproximam-nos de Garrinchas."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«O gato dormia ___ a mesa, em cima da toalha.»",
+    "opcoes": [
+     "sob",
+     "sub",
+     "entre",
+     "sobre"
+    ],
+    "certa": 3,
+    "explicacao": "Sobre = por cima de."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada conceito à definição.",
+    "pares": [
+     [
+      "Encaixe",
+      "uma história dentro de outra"
+     ],
+     [
+      "Encadeamento",
+      "acontecimentos uns a seguir aos outros"
+     ],
+     [
+      "Alternância",
+      "duas histórias que vão mudando"
+     ],
+     [
+      "Figurante",
+      "personagem que cria ambiente"
+     ],
+     [
+      "Monólogo",
+      "a personagem fala consigo mesma"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Compara Hans e Garrinchas quanto ao regresso à terra natal.",
+    "r": "Os dois desejam voltar e nenhum consegue. Hans não regressa porque o pai não o perdoa, apesar de enriquecer. Garrinchas não chega porque a idade, a neve e a noite o obrigam a parar. Hans fica com mágoa; Garrinchas encontra companhia e calor na ermida.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Será que Hans tomou a decisão certa ao fugir? Dá a tua opinião com dois argumentos.",
+    "r": "Resposta pessoal, com posição clara e dois argumentos do texto. Sim: seguiu a sua vocação e construiu uma vida. Não: perdeu a família e viveu com culpa e saudade. Deve ter conectores e uma conclusão."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "4. Narrativas de autores de língua portuguesa",
+  "disciplina": "Português",
+  "tema": "Cap. 3.2 · p. 89-110",
+  "materia": "## Autores e países\n| Texto | Autor | País |\n|---|---|---|\n| O Gato Malhado e a Andorinha Sinhá | Jorge Amado | Brasil |\n| A montanha da água lilás | Pepetela | Angola |\n| A menina sem palavra | Mia Couto | Moçambique |\n| O Carnaval da Vitória | Manuel Rui | Angola |\n## O Gato Malhado e a Andorinha Sinhá (p. 90-95, 109)\n### Enredo\n- Na primavera, o gato aparece no parque e todos os animais fogem, menos a **Andorinha Sinhá**\n- Ela provoca-o, chama-lhe feio e nasce entre eles uma relação especial\n- A história está organizada pelas **estações do ano**, que acompanham o amor: nasce na primavera e acaba no inverno\n### Ideias principais\n- O amor impossível entre seres diferentes\n- O preconceito e os boatos da comunidade\n- **Personificação**: os animais, o Vento, a Manhã e o Tempo agem como pessoas\n## A montanha da água lilás (p. 96-98)\n### Enredo\n- O narrador diz que ouviu a história ao **avô Bento**\n- Na montanha vivem os **lupis**, seres cor de laranja que falam: os pequenos (cambutinhas) e os maiores\n- Rinocerontes invadem a montanha e os lupis, unidos, expulsam-nos com o barulho do seu grito\n### Ideias principais\n- É uma **fábula**: usa seres imaginários para falar de nós\n- A união dos mais fracos vence a força\n- **Onomatopeia** no próprio nome: «lupi»\n## A menina sem palavra (p. 100-103)\n### Enredo\n- Uma menina fala uma língua que ninguém entende. Só diz uma palavra: «mar»\n- O pai leva-a à praia, mas ela fica parada, a olhar\n- Para a salvar da maré, o pai inventa uma história e, a meio, não sabe acabá-la\n- É a filha que a termina. As duas histórias juntam-se\n### Ideias principais\n- Há uma história dentro de outra (**encaixe**)\n- O poder das histórias e do afeto entre pai e filha\n- Mia Couto **inventa palavras**\n## O Carnaval da Vitória (p. 104-107)\nExcerto do livro *Quem me dera ser onda*.\n### Enredo\n- Em **Luanda**, depois da independência, o pai **Diogo** cria um porco às escondidas num sétimo andar\n- Para o pai, o porco é comida. Para os filhos, **Zeca** e **Ruca**, é um amigo. A mãe, Dona Liloca, hesita\n- Os miúdos fazem um plano para levar o porco à escola\n### Ideias principais\n- Humor e crítica à vida na cidade e à falta de comida\n- O olhar das crianças contra o olhar prático do pai\n## Variedades do português (p. 93, 99, 226)\n| Português europeu | Português do Brasil |\n|---|---|\n| Vi-o ontem | Vi ele ontem |\n| Ele emocionou-me | Ele me emocionou |\n| Estava a passar | Estava passando |\n| Havia muita gente | Tinha muita gente |\n| Vi o meu amigo | Vi meu amigo |\n- As variedades não são certas nem erradas: cada uma tem a sua norma\n## Gramática deste capítulo\n- Modificador do grupo verbal (p. 93, 271)\n- Condicional (p. 99, 247)\n- Orações relativas (p. 103, 280)\n- Modificador do nome restritivo e apositivo (p. 107, 273)\n## Ortografia (p. 99)\nVerbos em **-air** (cair, sair, trair, distrair): na 3.ª pessoa do plural do presente escreve-se **caem, saem, traem**, sem i.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "De que país é Mia Couto?",
+    "opcoes": [
+     "Moçambique",
+     "Angola",
+     "Brasil",
+     "Cabo Verde"
+    ],
+    "certa": 0,
+    "explicacao": "Nasceu na Beira."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que animal não foge do Gato Malhado?",
+    "opcoes": [
+     "O Papagaio",
+     "A Andorinha Sinhá",
+     "O Cão Dinamarquês",
+     "A Vaca Mocha"
+    ],
+    "certa": 1,
+    "explicacao": "É a única que o enfrenta, e com humor.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que recurso expressivo está na base de O Gato Malhado e a Andorinha Sinhá?",
+    "opcoes": [
+     "Onomatopeia",
+     "Anáfora",
+     "Personificação",
+     "Pleonasmo"
+    ],
+    "certa": 2,
+    "explicacao": "Animais e elementos da Natureza falam, amam e julgam.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Como acompanham as estações a história do gato e da andorinha?",
+    "opcoes": [
+     "O amor nasce no inverno e cresce no verão",
+     "As estações só indicam a idade das personagens",
+     "A história passa-se toda num dia de primavera",
+     "O amor nasce na primavera e perde-se no inverno"
+    ],
+    "certa": 3,
+    "explicacao": "A Natureza reflete a evolução dos sentimentos."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Como expulsam os lupis os rinocerontes?",
+    "opcoes": [
+     "Com a força do seu grito em conjunto",
+     "Com armadilhas na floresta",
+     "Com a ajuda de caçadores",
+     "Com uma tempestade"
+    ],
+    "certa": 0,
+    "explicacao": "A união compensa a falta de força.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual é a única palavra que o pai percebe da menina?",
+    "opcoes": [
+     "Lua",
+     "Mar",
+     "Pai",
+     "Água"
+    ],
+    "certa": 1,
+    "explicacao": "Por isso a leva à praia."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "O que acontece às duas histórias no fim de A menina sem palavra?",
+    "opcoes": [
+     "O pai esquece a história e voltam a casa em silêncio",
+     "A segunda história revela-se um sonho",
+     "Juntam-se: a menina termina a história e age dentro dela",
+     "A história do pai contradiz a primeira"
+    ],
+    "certa": 2,
+    "explicacao": "O encaixe desfaz-se e o conflito resolve-se com a palavra da filha.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que significa o porco para Zeca e Ruca?",
+    "opcoes": [
+     "Uma fonte de dinheiro",
+     "Um castigo do pai",
+     "Um animal perigoso",
+     "Um amigo e companheiro"
+    ],
+    "certa": 3,
+    "explicacao": "É o contrário do que pensa o pai."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "O Carnaval da Vitória passa-se em Luanda.",
+    "certa": true,
+    "explicacao": "Verdadeiro: num prédio, pouco depois da independência de Angola."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "O português do Brasil é uma versão errada do português europeu.",
+    "certa": false,
+    "explicacao": "Falso: é outra variedade, com a sua própria norma.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Passa para português europeu: «Ele me viu na rua.»",
+    "opcoes": [
+     "Ele viu eu na rua.",
+     "Me viu ele na rua.",
+     "Ele viu-me na rua.",
+     "Ele via-me-ia na rua."
+    ],
+    "certa": 2,
+    "explicacao": "Em frase afirmativa simples, o pronome vai para a direita do verbo."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«As folhas ___ no outono.»",
+    "opcoes": [
+     "caiem",
+     "cáiem",
+     "caim",
+     "caem"
+    ],
+    "certa": 3,
+    "explicacao": "Nos verbos em -air não há i na 3.ª pessoa do plural."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada texto ao autor.",
+    "pares": [
+     [
+      "O Gato Malhado e a Andorinha Sinhá",
+      "Jorge Amado"
+     ],
+     [
+      "A montanha da água lilás",
+      "Pepetela"
+     ],
+     [
+      "A menina sem palavra",
+      "Mia Couto"
+     ],
+     [
+      "O Carnaval da Vitória",
+      "Manuel Rui"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "O que é uma fábula? Mostra que A montanha da água lilás se aproxima desse género.",
+    "r": "A fábula é uma narrativa, normalmente curta, em que animais ou outros seres falam e agem como pessoas, para transmitir um ensinamento. Aqui os lupis falam, organizam-se e reúnem-se; o seu exemplo mostra que a união vence a força."
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Explica a diferença de atitude entre o pai e os filhos em O Carnaval da Vitória.",
+    "r": "O pai vê o porco como alimento e trata-o como um investimento, à espera da matança. Os filhos lavam-no, brincam com ele e contam as suas aventuras na escola: é um membro da família. O contraste cria humor e crítica.",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "5. Narrativas com viajantes",
+  "disciplina": "Português",
+  "tema": "Cap. 3.3 · p. 111-134",
+  "materia": "## Assobiando à vontade, de Mário Dionísio (p. 112-118)\n### Enredo\n- Hora de ponta em **Lisboa**. O elétrico vai cheio e as pessoas empurram-se até entrar\n- Lá dentro volta o silêncio e a distância entre classes sociais\n- Um homem de chapéu coçado senta-se e começa a **assobiar**\n- Primeiro há escândalo. Depois uma criança acha graça, uma senhora lembra-se da infância e muitos sorriem\n- O homem sai, riem-se todos por um momento e, logo a seguir, volta tudo ao silêncio\n### Ideias principais\n- A liberdade de um contra as **convenções sociais** de todos\n- As pessoas vivem presas às aparências; a criança ainda não\n- O efeito do assobio é passageiro\n- O narrador **não participa** e usa ironia e perguntas para mostrar o que os passageiros pensam\n## Um passageiro pouco à vontade, de Pedro Freire Costa (p. 120-122)\nDo livro *O mercador da galáxia*, **ficção científica**.\n- Ano **2117**. O mercador **Olof Astor** leva a bordo da nave *Helena* um passageiro que não queria: o **Sr. Smith**\n- Smith enjoa por falta de gravidade e Olof entra em pânico com a ideia de ter vómito a flutuar\n- Dá-lhe solas magnéticas para andar no chão\n- O humor nasce de um problema muito humano num cenário futurista\n## O Papagaio Verde, de Jorge de Sena (p. 124-126)\n- Narrador **participante**, que recorda a infância\n- O papagaio vive na varanda da cozinha; viajou em navios e aprendeu com os marinheiros palavrões que escandalizam a mãe\n- A criança sente-se fechada em casa como num presídio e o papagaio é cor, aventura e companhia\n## Um continente que desapareceu, de Júlio Verne (p. 128-131)\nDe *Vinte mil léguas submarinas*.\n- O professor **Aronnax**, narrador participante, é prisioneiro do capitão **Nemo** no submarino *Nautilus*\n- Fazem um passeio noturno, a pé, no fundo do mar\n- Aronnax vê um vulcão, depois ruínas e, por fim, percebe onde está: na **Atlântida**\n- As perguntas seguidas mostram a sua curiosidade crescente\n## A máquina do tempo, de H. G. Wells (p. 133)\nO Viajante no Tempo mostra um **modelo** da máquina aos amigos. Quando se carrega na alavanca, o modelo desaparece.\n## O que é a ficção científica?\nImagina mundos possíveis a partir da ciência e da técnica: viagens no espaço, no fundo do mar ou no tempo. Júlio Verne é um dos pioneiros.\n## Gramática deste capítulo\n- Frase ativa e passiva; agente da passiva (p. 119, 271, 275)\n- Formas não finitas; infinitivo pessoal (p. 123, 247-255)\n- Predicativo do complemento direto e verbo transitivo-predicativo, matéria nova (p. 127, 246, 271)\n- Conjunções e orações coordenadas (p. 132, 260, 276-277)\n## Palavras que se confundem\n- **Senão** = caso contrário, a não ser. **Se não** = caso não (p. 118)\n- **Onde** só para lugares. Para tempo e situações usa **em que** (p. 131)",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Onde se passa a ação de Assobiando à vontade?",
+    "opcoes": [
+     "Num elétrico de Lisboa",
+     "Num comboio do Porto",
+     "Numa sala de espera",
+     "Num autocarro de Coimbra"
+    ],
+    "certa": 0,
+    "explicacao": "Na hora de ponta, na Baixa."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque escandaliza tanto o assobio do homem?",
+    "opcoes": [
+     "Porque era proibido por um aviso no elétrico",
+     "Porque quebra uma regra de comportamento que ninguém escreveu",
+     "Porque impedia o condutor de trabalhar",
+     "Porque a música ofendia alguém"
+    ],
+    "certa": 1,
+    "explicacao": "As convenções sociais pesam mais do que as regras escritas.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "O que mostra o final do conto Assobiando à vontade?",
+    "opcoes": [
+     "Que os passageiros mudaram para sempre",
+     "Que o homem foi castigado",
+     "Que a liberdade durou pouco e as convenções voltaram",
+     "Que a criança aprendeu a assobiar"
+    ],
+    "certa": 2,
+    "explicacao": "O silêncio e a dignidade regressam ao elétrico.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Quem reage primeiro com alegria ao assobio?",
+    "opcoes": [
+     "O condutor",
+     "A senhora opulenta",
+     "Um senhor do jornal",
+     "Uma criança"
+    ],
+    "certa": 3,
+    "explicacao": "Ainda não está presa às aparências."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que problema tem o Sr. Smith na nave?",
+    "opcoes": [
+     "Enjoa por causa da falta de gravidade",
+     "Perde-se nos corredores",
+     "Não tem bilhete",
+     "Tem medo do escuro"
+    ],
+    "certa": 0,
+    "explicacao": "Olof dá-lhe solas magnéticas."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Em que submarino viaja o capitão Nemo?",
+    "opcoes": [
+     "Helena",
+     "Nautilus",
+     "Elseneur",
+     "Angus"
+    ],
+    "certa": 1,
+    "explicacao": "Helena é a nave de Olof Astor.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que descobre Aronnax no fim do passeio submarino?",
+    "opcoes": [
+     "Um navio carregado de ouro",
+     "Uma cidade habitada",
+     "As ruínas da Atlântida",
+     "A saída para a superfície"
+    ],
+    "certa": 2,
+    "explicacao": "O nome é revelado no fim, o que aumenta a surpresa."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que tipo de narrador tem O Papagaio Verde?",
+    "opcoes": [
+     "Não participante, porque fala do papagaio",
+     "Não participante, porque usa a 3.ª pessoa",
+     "Coletivo, porque fala pela família",
+     "Participante, porque conta a sua infância"
+    ],
+    "certa": 3,
+    "explicacao": "Usa a 1.ª pessoa.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Despacha-te, ___ perdes o autocarro.»",
+    "opcoes": [
+     "senão",
+     "se não",
+     "senâo",
+     "se-não"
+    ],
+    "certa": 0,
+    "explicacao": "Significa «caso contrário».",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Qual frase usa mal a palavra «onde»?",
+    "opcoes": [
+     "A casa onde vivo é antiga.",
+     "Foi uma época onde tudo mudou.",
+     "A praia onde nadei é fria.",
+     "Não sei onde pus a chave."
+    ],
+    "certa": 1,
+    "explicacao": "Época é tempo: diz-se «em que tudo mudou»."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "A máquina do tempo e O mercador da galáxia são ficção científica.",
+    "certa": true,
+    "explicacao": "Verdadeiro: partem da ciência e da técnica para imaginar outros mundos."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada autor à obra.",
+    "pares": [
+     [
+      "Mário Dionísio",
+      "Assobiando à vontade"
+     ],
+     [
+      "Pedro Freire Costa",
+      "Um passageiro pouco à vontade"
+     ],
+     [
+      "Jorge de Sena",
+      "O Papagaio Verde"
+     ],
+     [
+      "Júlio Verne",
+      "Vinte mil léguas submarinas"
+     ],
+     [
+      "H. G. Wells",
+      "A máquina do tempo"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Explica como reagem os passageiros ao homem que assobia, do início ao fim.",
+    "r": "Primeiro ficam chocados e fingem não ver. Depois habituam-se e alguns sorriem, sobretudo por causa da criança e das lembranças de infância. Quando ele sai, olham uns para os outros e riem. Por fim, lembram-se da sua posição e regressam ao silêncio.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Escreve a mensagem de Assobiando à vontade para os dias de hoje, com um exemplo.",
+    "r": "As pessoas deixam de ser espontâneas por medo do que os outros pensam. Hoje acontece, por exemplo, quando alguém não dança, não canta ou não publica algo com receio de ser gozado. O conto mostra que um gesto livre pode aproximar as pessoas."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "6. Narrativas fantásticas",
+  "disciplina": "Português",
+  "tema": "Cap. 3.4 · p. 135-160",
+  "materia": "## O que é o fantástico?\nAcontecimentos impossíveis entram num mundo que parece normal: tempos que se misturam, dragões, mortos que ganham vida, retratos que mudam.\n## A inaudita guerra da avenida Gago Coutinho, de Mário de Carvalho (p. 136-145)\n**Inaudita** quer dizer nunca ouvida, extraordinária.\n### Enredo\n- **Clio**, musa da História, adormece enquanto tece e mistura dois fios: **4 de junho de 1148** e **29 de setembro de 1984**\n- O exército mouro de **Ibn-el-Muftar**, a caminho de Lisboa, aparece no meio do trânsito\n- O polícia **Manuel Reis Tobias** pede ajuda; chegam a polícia do comissário **Nunes** e a tropa do capitão **Aurélio Soares**\n- Quando os dois chefes vão falar, Clio acorda e devolve cada um ao seu tempo\n- Apaga a memória de todos com água do rio **Letes**\n### Consequências\n- Os mouros recordam pouco e seguem caminho\n- Os militares têm de explicar em processo o que lá faziam\n- Clio fica 400 anos sem **ambrósia**, o alimento dos deuses\n### Porque tem graça\n- Cada lado interpreta o outro à luz do que conhece: uns pensam em feitiçaria, outros em publicidade ou filme\n- Linguagem militar e solene para uma situação absurda\n- Crítica às autoridades e à burocracia\n## A queda de um reino, de J. R. R. Tolkien (p. 146-148)\nDe *O Hobbit*.\n- O anão **Thorin** conta a Bilbo como a sua família perdeu o reino da montanha\n- A riqueza dos anões e da cidade de **Dale** atraiu o dragão **Smaug**, ganancioso e forte\n- O narrador do excerto é **participante**: Thorin fala da sua própria história\n## Frankenstein, de Mary Shelley (p. 150-152)\n- Romance publicado em **1818**\n- Numa noite de novembro, o cientista **Victor Frankenstein** dá vida à sua criatura\n- Sonhou com um ser belo e, quando ele abre os olhos, sente horror e foge\n- Tema: os **limites da ciência** e a responsabilidade de quem cria\n- **Frankenstein é o criador**, não a criatura, que não tem nome\n## O retrato de Dorian Gray, de Oscar Wilde (p. 154-156)\n- Dorian deseja ficar sempre jovem e que o **retrato** envelheça por ele\n- Depois de tratar mal a noiva, repara numa expressão de crueldade na boca do retrato\n- No espelho o seu rosto continua igual: o retrato mostra o que lhe vai na alma\n## O último Grimm, de Álvaro Magalhães (p. 158)\n**William** vê duas criaturas pequenas a beber água. Hesita entre acreditar ou não no que vê. Essa **dúvida** é típica do fantástico.\n## Gramática deste capítulo\n- Orações subordinadas substantivas completivas e suas funções (p. 144-145, 261, 280)\n- Temporais, causais, finais e condicionais (p. 149, 279)\n- **Concessivas**, matéria nova (p. 153, 279)\n- **Comparativas** e **consecutivas**, matéria nova (p. 156-157, 279)\n## Ortografia (p. 152)\nO **acento grave** só aparece quando a preposição **a** se junta a outra palavra: a + a = **à**, a + aquele = **àquele**.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem provoca a confusão na avenida Gago Coutinho?",
+    "opcoes": [
+     "Clio, a musa da História",
+     "Ibn-el-Muftar, o chefe mouro",
+     "O comissário Nunes",
+     "Homero, o poeta"
+    ],
+    "certa": 0,
+    "explicacao": "Adormece e mistura os fios de duas datas.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que dois anos se misturam no conto de Mário de Carvalho?",
+    "opcoes": [
+     "1143 e 1974",
+     "1148 e 1984",
+     "1147 e 1994",
+     "1248 e 1948"
+    ],
+    "certa": 1,
+    "explicacao": "Um ano depois da conquista de Lisboa e o tempo dos automobilistas.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que significa «inaudita»?",
+    "opcoes": [
+     "Violenta e longa",
+     "Silenciosa",
+     "Nunca ouvida, extraordinária",
+     "Injusta"
+    ],
+    "certa": 2,
+    "explicacao": "In- (negação) + ouvir."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Como faz Clio com que as personagens esqueçam tudo?",
+    "opcoes": [
+     "Com ambrósia",
+     "Com um novo sono",
+     "Com uma ordem de Alá",
+     "Com água do rio Letes"
+    ],
+    "certa": 3,
+    "explicacao": "Na mitologia, as águas do Letes apagam a memória."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Porque é cómico o encontro entre mouros e lisboetas?",
+    "opcoes": [
+     "Cada grupo explica o outro com o que conhece do seu tempo",
+     "Todos percebem logo que é um engano",
+     "Os mouros falam português moderno",
+     "Ninguém se assusta com ninguém"
+    ],
+    "certa": 0,
+    "explicacao": "Feitiço para uns, filme ou publicidade para outros.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem é Frankenstein no romance de Mary Shelley?",
+    "opcoes": [
+     "O monstro",
+     "O cientista que cria o ser",
+     "O pai da criatura morta",
+     "O narrador que visita o castelo"
+    ],
+    "certa": 1,
+    "explicacao": "A criatura não tem nome. É um erro muito comum.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que sente Victor quando a criatura ganha vida?",
+    "opcoes": [
+     "Orgulho e alegria",
+     "Indiferença",
+     "Horror e repugnância",
+     "Amor de pai"
+    ],
+    "certa": 2,
+    "explicacao": "O sonho belo desfaz-se: há aqui uma antítese."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que mostra a mudança no retrato de Dorian Gray?",
+    "opcoes": [
+     "Que a tinta era de má qualidade",
+     "Que Dorian adoeceu",
+     "Que o pintor o retocou",
+     "A sua corrupção interior"
+    ],
+    "certa": 3,
+    "explicacao": "O rosto dele fica igual; o retrato guarda os seus atos.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "O que atraiu Smaug ao reino dos anões?",
+    "opcoes": [
+     "O ouro e as joias",
+     "A comida de Dale",
+     "Um feitiço de Gandalf",
+     "A guerra com os elfos"
+    ],
+    "certa": 0,
+    "explicacao": "Os dragões do livro roubam e guardam tesouros."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "Hesitar entre acreditar ou não no que se vê é típico do fantástico.",
+    "certa": true,
+    "explicacao": "Verdadeiro: é o que acontece a William em O último Grimm."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Entreguei o livro ___ professora.»",
+    "opcoes": [
+     "á",
+     "a",
+     "à",
+     "há"
+    ],
+    "certa": 2,
+    "explicacao": "Preposição a + artigo a. O acento é grave."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada personagem à obra.",
+    "pares": [
+     [
+      "Ibn-el-Muftar",
+      "A inaudita guerra da avenida Gago Coutinho"
+     ],
+     [
+      "Thorin",
+      "O Hobbit"
+     ],
+     [
+      "Victor",
+      "Frankenstein"
+     ],
+     [
+      "Dorian",
+      "O retrato de Dorian Gray"
+     ],
+     [
+      "William",
+      "O último Grimm"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Resume A inaudita guerra da avenida Gago Coutinho em quatro frases.",
+    "r": "A musa Clio adormece e mistura duas datas, 1148 e 1984. Um exército mouro surge no meio do trânsito de Lisboa e a polícia e a tropa são chamadas. Quando os chefes vão dialogar, Clio acorda e devolve cada um ao seu tempo, apagando-lhes a memória. No fim, os militares têm de se justificar e Clio é castigada.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Que aviso faz Frankenstein sobre a ciência? Relaciona-o com uma tecnologia atual.",
+    "r": "Quem cria é responsável pelo que cria: a ciência precisa de limites éticos. Hoje pode relacionar-se com a inteligência artificial ou a manipulação genética, em que é preciso pensar nas consequências antes de avançar."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "7. Textos dramáticos (teatro)",
+  "disciplina": "Português",
+  "tema": "Cap. 4 · p. 161-185",
+  "materia": "## Características do texto dramático (p. 292-293)\nÉ escrito para ser **representado**. Pode ser em prosa ou em verso. Não precisa de narrador.\n### Falas ou réplicas (p. 292)\n- É o que as personagens dizem, em discurso direto, depois do seu nome\n- **Diálogo**: falam umas com as outras\n- **Monólogo**: a personagem fala consigo mesma\n- **Aparte**: comentário para o público, que as outras personagens fingem não ouvir\n### Didascálias ou indicações cénicas (p. 292)\n- Aparecem em **itálico** ou entre **parênteses**; não são ditas\n- Informam sobre cenário, adereços, figurinos, luz, som, gestos, movimentos e tom de voz\n### Estrutura externa (p. 293)\n- **Ato**: grande divisão, com mudança de tempo ou de espaço\n- **Cena**: divisão do ato, muda com a entrada ou saída de personagens\n### Elementos (p. 293)\nPersonagens, ação, espaço e tempo. São mostrados em palco, não contados.\n## Quem faz o quê no teatro (p. 293)\n| Profissão | O que faz |\n|---|---|\n| Dramaturgo | escreve a peça |\n| Encenador | dirige o espetáculo |\n| Ator | representa |\n| Cenógrafo | cria os cenários |\n| Figurinista | trata das roupas |\n| Aderecista | trata dos adereços |\n| Luminotécnico | trata da luz |\n| Sonoplasta | trata do som |\n- **Texto dramático** é o que se lê. **Texto teatral** ou espetáculo é o que se vê em palco.\n## A ilha encantada, de Hélia Correia (p. 162-166)\nVersão para jovens de *A tempestade*, de **William Shakespeare**. Escrita em verso.\n- **Próspero**, duque de Milão e mago, foi traído pelo irmão, **António**, e vive numa ilha com a filha, Miranda\n- Com magia, prende na ilha os que o traíram\n- O espírito **Ariel** tem pena dos prisioneiros. Próspero ouve-o e escolhe o **perdão** em vez da vingança\n- Renuncia à magia e promete a liberdade a Ariel\n- **Gonçalo** é o exemplo de lealdade\n## Aquilo que os olhos veem ou O Adamastor, de Manuel António Pina (p. 168-175)\n- Uma nau portuguesa atravessa uma tempestade no **Cabo das Tormentas**, no tempo das Descobertas\n- **Manuel** conta a **Mestre João** que o gigante Adamastor o procura; o pai dele tinha viajado com **Bartolomeu Dias**\n- Mestre João primeiro duvida e depois também vê o gigante\n- Fica sempre a dúvida: é real ou imaginação?\n- Os efeitos de som e de luz (relâmpagos, trovões, vozes fora de cena) são essenciais\n## Vanessa vai à luta, de Luísa Costa Gomes (p. 176-183)\n- **Vanessa** gosta de brincar às guerras e às naves; a mãe quer penteá-la e que brinque «como menina»\n- **Rodrigo**, o irmão, passa o dia a ver televisão\n- A peça tem 12 cenas e não está dividida em atos\n- Com humor, critica as ideias feitas sobre o que é «de rapaz» e «de rapariga»: defende a **igualdade de género**\n- Linguagem informal e onomatopeias\n## História breve da Lua, de António Gedeão (p. 184)\nUm **Astrónomo** mostra a Lua pelo óculo a **Jerónimo** e **Agapito**. O humor nasce das ideias erradas que eles têm. A última fala junta ciência e poesia.\n## Gramática deste capítulo\n- Adversativas e concessivas; causais e consecutivas (p. 167, 277-279)\n- Subordinação adverbial, adjetiva e substantiva, matéria nova (p. 172, 278)\n- Discurso direto e indireto (p. 179, 282-283)\n## Ortografia (p. 172)\n**Veem, creem, leem, deem**: dois «e» e sem acento.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "O que são as didascálias?",
+    "opcoes": [
+     "Indicações cénicas para a representação",
+     "Falas ditas para o público",
+     "Divisões de um ato",
+     "Nomes das personagens"
+    ],
+    "certa": 0,
+    "explicacao": "Não são ditas pelos atores.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quando muda a cena?",
+    "opcoes": [
+     "Quando cai o pano",
+     "Quando entra ou sai uma personagem",
+     "Quando muda o encenador",
+     "De dez em dez minutos"
+    ],
+    "certa": 1,
+    "explicacao": "A mudança de ato é maior: de espaço ou de tempo.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Uma personagem comenta para o público que a amiga mente, e a amiga não ouve. O que é isto?",
+    "opcoes": [
+     "Um monólogo",
+     "Uma didascália",
+     "Um aparte",
+     "Um diálogo"
+    ],
+    "certa": 2,
+    "explicacao": "As outras personagens em cena fingem não ouvir.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem dirige a representação de uma peça?",
+    "opcoes": [
+     "O dramaturgo",
+     "O cenógrafo",
+     "O aderecista",
+     "O encenador"
+    ],
+    "certa": 3,
+    "explicacao": "O dramaturgo escreve a peça."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quem trata dos efeitos de som?",
+    "opcoes": [
+     "O sonoplasta",
+     "O luminotécnico",
+     "O figurinista",
+     "O ponto"
+    ],
+    "certa": 0,
+    "explicacao": "Som: sonoplastia. Luz: luminotecnia."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que decide Próspero sobre quem o traiu?",
+    "opcoes": [
+     "Condena-os à morte",
+     "Perdoa-lhes",
+     "Deixa-os presos na ilha",
+     "Transforma-os em espíritos"
+    ],
+    "certa": 1,
+    "explicacao": "A razão e a compaixão vencem a vingança.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que papel tem Ariel nessa decisão?",
+    "opcoes": [
+     "Engana Próspero para fugir",
+     "Pede a Próspero que se vingue",
+     "A sua pena dos prisioneiros faz Próspero refletir",
+     "Liberta os prisioneiros às escondidas"
+    ],
+    "certa": 2,
+    "explicacao": "Se um espírito se comove, um homem também deve comover-se."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que peça inspirou A ilha encantada?",
+    "opcoes": [
+     "Hamlet",
+     "Romeu e Julieta",
+     "Macbeth",
+     "A tempestade"
+    ],
+    "certa": 3,
+    "explicacao": "É de William Shakespeare."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque são importantes os relâmpagos na peça de Manuel António Pina?",
+    "opcoes": [
+     "Criam medo e deixam entrever o Adamastor",
+     "Indicam que é hora do intervalo",
+     "Mostram que é verão",
+     "Servem para iluminar o público"
+    ],
+    "certa": 0,
+    "explicacao": "Os efeitos cénicos ajudam a contar a história."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que ideia defende Vanessa vai à luta?",
+    "opcoes": [
+     "As crianças não devem ver televisão",
+     "Rapazes e raparigas devem poder ser como são",
+     "As raparigas não devem brincar às guerras",
+     "Os irmãos devem brincar separados"
+    ],
+    "certa": 1,
+    "explicacao": "O tema é a igualdade de género, tratado com humor.",
+    "final": true
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "O texto dramático precisa sempre de um narrador.",
+    "certa": false,
+    "explicacao": "Falso: a ação é mostrada pelas falas e pela representação."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Os alunos ___ muito.» (verbo ler)",
+    "opcoes": [
+     "lêem",
+     "lêm",
+     "leiem",
+     "leem"
+    ],
+    "certa": 3,
+    "explicacao": "Dois «e», sem acento."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada profissional à sua tarefa.",
+    "pares": [
+     [
+      "Dramaturgo",
+      "escreve a peça"
+     ],
+     [
+      "Cenógrafo",
+      "cria os cenários"
+     ],
+     [
+      "Figurinista",
+      "trata das roupas"
+     ],
+     [
+      "Luminotécnico",
+      "trata da luz"
+     ],
+     [
+      "Aderecista",
+      "trata dos objetos de cena"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Passa para discurso indireto: — Vem comigo ao parque amanhã — pediu a mãe à Vanessa.",
+    "r": "A mãe pediu à Vanessa que fosse com ela ao parque no dia seguinte. (Ou: pediu à Vanessa para ir com ela.)",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Escreve uma cena curta entre duas personagens que discutem o comando da televisão. Usa pelo menos duas didascálias e um aparte.",
+    "r": "Deve ter: didascália inicial com espaço e personagens; nome antes de cada fala; discurso direto; duas didascálias (gestos ou tom, entre parênteses); um aparte assinalado «(à parte)» ou «(para o público)»."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "8. Textos poéticos",
+  "disciplina": "Português",
+  "tema": "Cap. 5 · p. 186-223",
+  "materia": "## Noções de versificação (p. 294-295)\n- **Verso**: cada linha do poema. **Estrofe**: conjunto de versos\n- **Sujeito poético**: a voz que fala no poema. Não é o mesmo que o poeta\n- **Refrão**: verso ou versos que se repetem\n### Nomes das estrofes (p. 294)\n| Versos | Nome | Versos | Nome |\n|---|---|---|---|\n| 1 | monóstico | 6 | sextilha |\n| 2 | dístico | 7 | sétima |\n| 3 | terceto | 8 | oitava |\n| 4 | quadra | 9 | nona |\n| 5 | quintilha | 10 | décima |\n### Métrica e escansão (p. 294)\n- Contam-se as sílabas só até à **última sílaba tónica** do verso\n- Vogal átona no fim de uma palavra junta-se à vogal que começa a seguinte\n- 5 sílabas: **redondilha menor**. 7 sílabas: **redondilha maior**. 10: **decassílabo**. 12: **alexandrino**\n- Exemplo: «A/ mi/nha/ ca/sa/ bran/ca» tem **6** sílabas métricas: a última tónica é «bran»\n### Rima (p. 295)\n| Tipo | Esquema |\n|---|---|\n| Cruzada | abab |\n| Emparelhada | aabb |\n| Interpolada | abba |\n- **Consoante**: rimam vogais e consoantes a partir da tónica (cantado / fado)\n- **Toante**: só rimam as vogais (pino / amigo)\n- Verso **branco** ou solto: não rima (o manual chama-lhe verso livre)\n### Soneto (p. 199)\n14 versos: **2 quadras + 2 tercetos**, normalmente decassílabos. O fim costuma ter a chave do poema.\n## Os poemas do capítulo\n### Cantiga de amigo, de Mendinho (p. 188-190)\nPoesia medieval, cantada. O autor é homem, mas o sujeito poético é uma **rapariga** que espera o amigo (namorado). Está numa ermida, cercada pelas ondas. O refrão repete a espera e aumenta a aflição.\n### Senhora, partem tam tristes, de João Roiz de Castelo Branco (p. 191-192)\nCantiga sobre a dor da partida. Os **olhos** representam quem ama. Exagero e repetição mostram a tristeza.\n### Comigo me desavim, de Sá de Miranda (p. 194-195)\nO sujeito está em conflito **consigo mesmo** e não consegue fugir de si. O recurso principal é a **antítese**. Sá de Miranda trouxe para Portugal formas do Renascimento italiano, como o soneto.\n### Luís de Camões (p. 196-201)\n- **Descalça vai para a fonte**: retrato de **Leanor**, bela e insegura. Tem **mote** e **voltas**, em redondilha maior\n- **Amor é um fogo que arde sem se ver**: soneto. Define o Amor com **metáforas** e **antíteses**, porque ele é contraditório\n- **Os bons vi sempre passar**: o **desconcerto do mundo**. Os bons sofrem e os maus vivem bem; ele foi mau e só ele foi castigado\n### O colchão dentro do toucado, de Nicolau Tolentino (p. 202-203)\nSoneto **satírico**. A mãe procura um colchão roubado e descobre-o no penteado enorme da filha. Critica a moda exagerada do século XVIII.\n### Barca bela, de Almeida Garrett (p. 206-208)\nO sujeito poético avisa um pescador do perigo da **sereia**. O perigo do mar representa a **atração amorosa**. O refrão e o ritmo lembram a canção popular.\n### Boas noites, de João de Deus (p. 210-211)\nDiálogo entre um **caçador** e uma **lavadeira**. A cadela perdida é um pretexto para namorar; ela responde com ironia.\n### De tarde, de Cesário Verde (p. 213-214)\nUm piquenique que «dava uma aguarela». Poesia de **sensações**, com cores e sabores. O centro é o ramo vermelho de **papoulas**. Quatro quadras, decassílabos, rima cruzada.\n### Porto Grande, de Terêncio Anahory (p. 216-218)\nCabo Verde. A baía da ilha de São Vicente: luzes, sons dos barcos, memória do passado.\n### O pescador velho, de Glória de Sant'Anna (p. 219)\nMoçambique. Diálogo com um pescador que já não encontra peixe.\n### O moringue, de Henrique Guerra (p. 220)\nAngola. O **moringue** é uma bilha de barro que mantém a água fresca. Fala do valor da água e da partilha com quem passa.\n### Quadrilha, de Carlos Drummond de Andrade (p. 221)\nBrasil. Uma cadeia de amores não correspondidos, com humor e ironia. Só Lili casa, e com alguém que não estava na história.\n### As fadas, de Antero de Quental (p. 222)\nO sujeito poético acredita nas fadas e descreve como são, onde vivem e a riqueza dos seus vestidos.\n## Fazer um resumo (p. 209)\nReduz o texto a cerca de um terço: guarda as ideias principais, corta exemplos e troca enumerações por uma palavra geral. Escreve com palavras tuas.\n## Gramática deste capítulo\n- Formação de palavras (p. 190, 263-265)\n- Valores de «que»: comparativo e consecutivo (p. 192, 261)\n- Verbos derivados: intervir conjuga-se como **vir** (p. 195)\n- Condicionais e compromisso, matéria nova (p. 201, 276, 279)\n- Contração de pronomes: me + o = mo (p. 205, 241)\n- Relações de sentido (p. 218, 266)",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quantos versos tem uma quadra?",
+    "opcoes": [
+     "Quatro",
+     "Três",
+     "Cinco",
+     "Dois"
+    ],
+    "certa": 0,
+    "explicacao": "Três é terceto, dois é dístico."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Como se chama a rima com esquema abba?",
+    "opcoes": [
+     "Cruzada",
+     "Interpolada",
+     "Emparelhada",
+     "Toante"
+    ],
+    "certa": 1,
+    "explicacao": "abab é cruzada; aabb é emparelhada.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual é a estrutura de um soneto?",
+    "opcoes": [
+     "Três quadras e um dístico",
+     "Quatro tercetos e um dístico",
+     "Duas quadras e dois tercetos",
+     "Duas oitavas"
+    ],
+    "certa": 2,
+    "explicacao": "São 14 versos, normalmente decassílabos.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Quantas sílabas métricas tem a redondilha maior?",
+    "opcoes": [
+     "Cinco",
+     "Dez",
+     "Doze",
+     "Sete"
+    ],
+    "certa": 3,
+    "explicacao": "Cinco é a redondilha menor.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Até onde se contam as sílabas métricas de um verso?",
+    "opcoes": [
+     "Até à última sílaba tónica",
+     "Até à última sílaba",
+     "Até à vírgula",
+     "Até à penúltima palavra"
+    ],
+    "certa": 0,
+    "explicacao": "As sílabas átonas finais não contam.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Quem fala numa cantiga de amigo?",
+    "opcoes": [
+     "O trovador, em seu nome",
+     "Uma rapariga que espera o namorado",
+     "Um amigo que parte",
+     "O mar"
+    ],
+    "certa": 1,
+    "explicacao": "O autor é homem, mas o sujeito poético é feminino."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque usa Camões tantas antíteses para definir o Amor?",
+    "opcoes": [
+     "Porque o poema é satírico",
+     "Porque não gosta de rimas",
+     "Porque o Amor é contraditório",
+     "Porque descreve uma batalha"
+    ],
+    "certa": 2,
+    "explicacao": "Junta ideias opostas para mostrar a sua essência.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que é o desconcerto do mundo em Camões?",
+    "opcoes": [
+     "O mundo está em guerra",
+     "O amor nunca é correspondido",
+     "A Natureza é violenta",
+     "Os maus são premiados e os bons sofrem"
+    ],
+    "certa": 3,
+    "explicacao": "É a injustiça que o sujeito poético observa."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "O que critica Nicolau Tolentino no soneto do colchão?",
+    "opcoes": [
+     "A moda exagerada dos penteados",
+     "A pobreza das famílias",
+     "O roubo nas ruas",
+     "A falta de educação das mães"
+    ],
+    "certa": 0,
+    "explicacao": "É uma sátira com muito humor."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Que perigo representa a sereia em Barca bela?",
+    "opcoes": [
+     "O mau tempo",
+     "A atração amorosa",
+     "A pobreza",
+     "A guerra"
+    ],
+    "certa": 1,
+    "explicacao": "O mar e a sedução confundem-se.",
+    "final": true
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "Sujeito poético e poeta são sempre a mesma pessoa.",
+    "certa": false,
+    "explicacao": "Falso: o sujeito poético é uma voz criada no poema.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que recurso domina em Comigo me desavim?",
+    "opcoes": [
+     "Onomatopeia",
+     "Enumeração",
+     "Comparação",
+     "Antítese"
+    ],
+    "certa": 3,
+    "explicacao": "O sujeito não pode viver consigo nem fugir de si."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "O que causa humor no final de Quadrilha?",
+    "opcoes": [
+     "Lili, que não amava ninguém, é a única que casa",
+     "Todos acabam por casar",
+     "João ganha o jogo",
+     "Teresa volta do convento"
+    ],
+    "certa": 0,
+    "explicacao": "O acaso ri-se dos planos de todos."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada poema ao autor.",
+    "pares": [
+     [
+      "Barca bela",
+      "Almeida Garrett"
+     ],
+     [
+      "De tarde",
+      "Cesário Verde"
+     ],
+     [
+      "Comigo me desavim",
+      "Sá de Miranda"
+     ],
+     [
+      "Quadrilha",
+      "Carlos Drummond de Andrade"
+     ],
+     [
+      "As fadas",
+      "Antero de Quental"
+     ],
+     [
+      "Boas noites",
+      "João de Deus"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 2,
+    "p": "Liga o esquema ao tipo de rima.",
+    "pares": [
+     [
+      "abab",
+      "cruzada"
+     ],
+     [
+      "aabb",
+      "emparelhada"
+     ],
+     [
+      "abba",
+      "interpolada"
+     ]
+    ]
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Explica a diferença entre rima consoante e rima toante, com um exemplo de cada.",
+    "r": "Na consoante coincidem todos os sons a partir da vogal tónica (canção / coração). Na toante coincidem só as vogais (pino / amigo)."
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Mostra que Amor é um fogo que arde sem se ver é um soneto e explica o que diz sobre o Amor.",
+    "r": "Tem 14 versos, em duas quadras e dois tercetos, decassílabos, com rima. Diz que o Amor é contraditório: ao longo do poema junta ideias opostas (dor e prazer, prisão e vontade) e termina com uma pergunta sobre como pode algo tão contrário a si mesmo trazer amizade aos corações.",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "9. Gramática: classes de palavras",
+  "disciplina": "Português",
+  "tema": "GPS · p. 231-262",
+  "materia": "## Nome (p. 231-233)\n- **Próprio**: Lisboa. **Comum**: cidade. **Comum coletivo**: um conjunto, mesmo no singular (alcateia, cardume)\n- Varia em género, número e grau\n### Plural dos nomes compostos (p. 232)\n| Vão para o plural | Exemplo |\n|---|---|\n| os dois (nome + nome, nome + adjetivo) | obras-primas, quartas-feiras |\n| só o primeiro (ligados por preposição) | pés de vento |\n| só o segundo (verbo ou palavra invariável + nome) | guarda-chuvas |\n## Adjetivo (p. 234-235)\n- **Qualificativo**: dá uma qualidade (alto). **Numeral**: indica ordem (primeiro)\n### Graus do adjetivo (p. 235)\n| Grau | Exemplo |\n|---|---|\n| Comparativo de superioridade, igualdade, inferioridade | mais alto do que, tão alto como, menos alto do que |\n| Superlativo relativo | o mais alto, o menos alto |\n| Superlativo absoluto analítico | muito alto |\n| Superlativo absoluto sintético | altíssimo |\n- Irregulares: bom, melhor, ótimo; mau, pior, péssimo; grande, maior, máximo; pequeno, menor, mínimo\n- Atenção: célebre, **celebérrimo**; pobre, **paupérrimo**; amigo, **amicíssimo**\n## Determinante (p. 237-238)\nVem **antes do nome** e concorda com ele.\n| Subclasse | Exemplos |\n|---|---|\n| Artigo definido / indefinido | o, a / um, uma |\n| Demonstrativo | este, esse, aquele |\n| Possessivo | meu, teu, seu |\n| Indefinido | certo, outro |\n| Interrogativo | que?, qual? |\n| Relativo | cujo, cuja |\n## Quantificador (p. 239-240)\nVem antes do nome e indica quantidade.\n- **Numeral**: dois, dobro, metade\n- **Universal**: todos, qualquer, nenhum, cada, ambos (abrange o conjunto inteiro)\n- **Existencial**: alguns, muitos, poucos, vários, bastantes, tantos (só uma parte)\n## Pronome (p. 241-245)\nEstá **no lugar** do grupo nominal.\n| Subclasse | Exemplos |\n|---|---|\n| Pessoal | eu, me, mim, o, lhe |\n| Demonstrativo | este, isso, aquilo |\n| Possessivo | meu, teu |\n| Indefinido | alguém, nada, tudo |\n| Interrogativo | quem?, o quê? |\n| Relativo | que, quem, o qual |\n### Determinante ou pronome? (p. 237, 243)\nOlha para a palavra seguinte. «**Este** livro é meu»: determinante. «**Este** é meu»: pronome.\n### Formas do pronome pessoal átono (p. 242)\n- Verbo acabado em -r, -s, -z: cai a letra e usa-se **-lo, -la**: comprar + o = comprá-lo\n- Verbo acabado em som nasal (-m, -ão, -õe): **-no, -na**: viram + o = viram-no\n### Lugar do pronome (p. 242)\n- **Depois** do verbo: frase afirmativa simples (Vi-o)\n- **Antes** do verbo: negação, certos advérbios, pronomes indefinidos e interrogativos, orações subordinadas (Não o vi; Quem o viu?)\n- **No meio**: futuro e condicional (vê-lo-ei; dar-te-ia)\n### Contrações (p. 241)\nme + o = **mo**; te + o = **to**; lhe + o = **lho**; nos + o = **no-lo**; vos + o = **vo-lo**\n## Verbo (p. 246-255)\n### Subclasses do verbo (p. 246)\n| Subclasse | O que pede | Exemplo |\n|---|---|---|\n| Intransitivo | nada | O bebé dormiu. |\n| Transitivo direto | complemento direto | Comi a sopa. |\n| Transitivo indireto | complemento indireto ou oblíquo | Gosto de música. |\n| Transitivo direto e indireto | os dois | Dei um livro ao Rui. |\n| Transitivo-predicativo | c. direto + predicativo | Acho o filme bom. |\n| Copulativo | predicativo do sujeito | Ela está feliz. |\n| Auxiliar | outro verbo | Tenho lido. / Foi feito. |\n- Copulativos: ser, estar, ficar, parecer, permanecer, continuar, tornar-se\n### Modos (p. 247)\n- **Indicativo**: factos. **Conjuntivo**: dúvida, desejo, hipótese. **Condicional**: depende de condição. **Imperativo**: ordem, pedido, conselho\n### Tempos do indicativo (p. 65, 251)\n| Tempo | Simples | Composto |\n|---|---|---|\n| Presente | falo | |\n| Pretérito perfeito | falei | tenho falado |\n| Pretérito imperfeito | falava | |\n| Pretérito mais-que-perfeito | falara | tinha falado |\n| Futuro | falarei | terei falado |\n### Tempos do conjuntivo (p. 86, 251)\n| Tempo | Simples | Composto |\n|---|---|---|\n| Presente (que eu) | fale | |\n| Pretérito perfeito (que eu) | | tenha falado |\n| Pretérito imperfeito (se eu) | falasse | |\n| Pretérito mais-que-perfeito (se eu) | | tivesse falado |\n| Futuro (quando eu) | falar | tiver falado |\n### Formas não finitas (p. 247)\n- **Infinitivo** impessoal (falar) e pessoal (falar, falares, falarmos...)\n- **Gerúndio** (falando) e **particípio passado** (falado)\n### Verbos derivados (p. 195)\nSeguem o verbo de origem: intervir como vir (ele **interveio**), propor como pôr (ele **propôs**), entreter como ter (ele **entreteve**), prever como ver (ele **previu**).\n## Advérbio (p. 256)\nNão varia em género nem número. Valores: tempo, lugar, modo, afirmação, negação, dúvida, quantidade e grau, inclusão, exclusão, designação.\n- **Conectivo**: contudo, porém, portanto, primeiro. **Interrogativo**: onde?, como? **Relativo**: onde, como\n## Preposição (p. 258)\na, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás. Contraem-se: de + o = do, em + a = na, por + o = pelo.\n- Locução **prepositiva** acaba em preposição: em cima **de**. Locução **adverbial** não: em cima\n## Interjeição (p. 259)\nExprime emoções: Ai!, Oxalá!, Bravo!\n## Conjunção (p. 260-261)\n| Coordenativas | Exemplos |\n|---|---|\n| Copulativas | e, nem, não só... mas também |\n| Adversativas | mas |\n| Disjuntivas | ou, ora... ora |\n| Conclusivas | logo |\n| Explicativas | pois, porquanto |\n- **Porém, contudo, portanto** não são conjunções: são advérbios conectivos e podem mudar de lugar\n- As subordinativas estão no resumo da frase complexa",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Este é o meu lugar.» Que classe é «este»?",
+    "opcoes": [
+     "Pronome demonstrativo",
+     "Determinante demonstrativo",
+     "Pronome pessoal",
+     "Quantificador existencial"
+    ],
+    "certa": 0,
+    "explicacao": "Não tem nome a seguir: está no lugar dele.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Vários alunos faltaram.» Que classe é «vários»?",
+    "opcoes": [
+     "Quantificador universal",
+     "Quantificador existencial",
+     "Determinante indefinido",
+     "Pronome indefinido"
+    ],
+    "certa": 1,
+    "explicacao": "Indica uma parte, sem número certo.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual destes é um quantificador universal?",
+    "opcoes": [
+     "Alguns",
+     "Muitos",
+     "Cada",
+     "Poucos"
+    ],
+    "certa": 2,
+    "explicacao": "Abrange todos os elementos, um a um."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Reescreve com pronome: «Vou comprar o jornal.»",
+    "opcoes": [
+     "Vou comprar-lhe.",
+     "Vou compra-lo.",
+     "Vou comprar-no.",
+     "Vou comprá-lo."
+    ],
+    "certa": 3,
+    "explicacao": "O verbo acaba em -r: cai o r e usa-se -lo, com acento em -á.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Reescreve com pronome: «Eles viram a Ana.»",
+    "opcoes": [
+     "Eles viram-na.",
+     "Eles viram-a.",
+     "Eles viram-la.",
+     "Eles viram-lhe."
+    ],
+    "certa": 0,
+    "explicacao": "Depois de som nasal usa-se -na.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Reescreve na negativa, com pronome: «Entreguei o trabalho à professora.»",
+    "opcoes": [
+     "Não entreguei-lho.",
+     "Não lho entreguei.",
+     "Não o lhe entreguei.",
+     "Não entreguei-o a ela."
+    ],
+    "certa": 1,
+    "explicacao": "Lhe + o = lho; com a negação, o pronome vai para antes do verbo.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que subclasse tem o verbo em «Acho este livro interessante»?",
+    "opcoes": [
+     "Copulativo",
+     "Transitivo direto e indireto",
+     "Transitivo-predicativo",
+     "Intransitivo"
+    ],
+    "certa": 2,
+    "explicacao": "Pede complemento direto (este livro) e predicativo (interessante).",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Qual destes é um verbo copulativo?",
+    "opcoes": [
+     "Correr",
+     "Dar",
+     "Comer",
+     "Parecer"
+    ],
+    "certa": 3,
+    "explicacao": "Liga o sujeito a uma característica."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Se eu ___ tempo, ia contigo.» Pretérito imperfeito do conjuntivo de ter:",
+    "opcoes": [
+     "tivesse",
+     "tinha",
+     "tiver",
+     "teria"
+    ],
+    "certa": 0,
+    "explicacao": "Tiver é futuro; teria é condicional."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«O professor ___ na discussão.» Pretérito perfeito de intervir:",
+    "opcoes": [
+     "interviu",
+     "interveio",
+     "intervim",
+     "intervia"
+    ],
+    "certa": 1,
+    "explicacao": "Conjuga-se como vir: ele veio, ele interveio.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é o superlativo absoluto sintético de «pobre»?",
+    "opcoes": [
+     "Pobríssimo é a única forma",
+     "Mais pobre",
+     "Paupérrimo",
+     "Muito pobre"
+    ],
+    "certa": 2,
+    "explicacao": "Muito pobre é o superlativo absoluto analítico."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é o plural de «guarda-chuva»?",
+    "opcoes": [
+     "guardas-chuva",
+     "guardas-chuvas",
+     "guarda-chuva",
+     "guarda-chuvas"
+    ],
+    "certa": 3,
+    "explicacao": "Verbo + nome: só o segundo vai para o plural."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 3,
+    "p": "«Porém» é uma conjunção adversativa.",
+    "certa": false,
+    "explicacao": "Falso: é um advérbio conectivo. A conjunção adversativa é «mas».",
+    "final": true
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "«Falara» e «tinha falado» são o mesmo tempo verbal.",
+    "certa": true,
+    "explicacao": "Verdadeiro: pretérito mais-que-perfeito, simples e composto."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 2,
+    "p": "Liga cada frase à subclasse do verbo.",
+    "pares": [
+     [
+      "O bebé adormeceu.",
+      "intransitivo"
+     ],
+     [
+      "Li o livro.",
+      "transitivo direto"
+     ],
+     [
+      "Telefonei à avó.",
+      "transitivo indireto"
+     ],
+     [
+      "Dei a bola ao Rui.",
+      "transitivo direto e indireto"
+     ],
+     [
+      "Ela está cansada.",
+      "copulativo"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga a palavra destacada à subclasse do pronome.",
+    "pares": [
+     [
+      "Ninguém veio.",
+      "indefinido"
+     ],
+     [
+      "O livro que li.",
+      "relativo"
+     ],
+     [
+      "Aquilo é teu?",
+      "demonstrativo"
+     ],
+     [
+      "Quem chegou?",
+      "interrogativo"
+     ],
+     [
+      "Vi-o ontem.",
+      "pessoal"
+     ]
+    ]
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Substitui por pronomes: a) Li a carta. b) Dei a carta ao João. c) Não vi os teus primos.",
+    "r": "a) Li-a. b) Dei-lha. c) Não os vi.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Explica a diferença entre «alguns alunos» e «alguns» em «Alguns alunos riram; alguns choraram».",
+    "r": "No primeiro caso «alguns» é quantificador existencial, porque vem antes do nome «alunos». No segundo é pronome indefinido, porque está sozinho, no lugar de «alguns alunos»."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "10. Gramática: funções sintáticas e formação de palavras",
+  "disciplina": "Português",
+  "tema": "GPS · p. 263-276",
+  "materia": "## Formação de palavras (p. 263-265)\n### Derivação\n- **Prefixação**: prefixo + base (infeliz)\n- **Sufixação**: base + sufixo (felizmente)\n- **Prefixo e sufixo ao mesmo tempo**: entardecer (não existe «entarde» nem «tardecer»)\n- **Não afixal**: nome tirado do verbo sem afixos (encontrar, o encontro)\n### Composição (p. 264)\n- Palavra + palavra (guarda-chuva), radical + palavra (hidroterapia), radical + radical (biologia)\n| Radical | Significado | Exemplo |\n|---|---|---|\n| bio | vida | biologia |\n| geo | terra | geografia |\n| crono | tempo | cronómetro |\n| grafo | escrita | biografia |\n| hidro | água | hidratar |\n| antropo | homem | antropologia |\n### Família de palavras (p. 264)\nPalavras com o mesmo radical: mar, marinho, marinheiro, maremoto.\n## Relações de sentido (p. 266)\n| Relação | Exemplo |\n|---|---|\n| Sinónimos | célebre / famoso |\n| Antónimos | cedo / tarde |\n| Hiperónimo (geral) e hipónimo (específico) | animal / cão |\n| Holónimo (todo) e merónimo (parte) | carro / roda |\n## Grupos da frase (p. 267)\nTêm o nome do seu **núcleo**: nominal (nome ou pronome), verbal, adjetival, adverbial e preposicional.\n## Funções sintáticas ao nível da frase (p. 268)\n### Sujeito\nControla a concordância do verbo.\n- **Simples**: O Rui saiu. **Composto**: O Rui e a Ana saíram\n- **Subentendido**: Saímos cedo (nós). **Indeterminado**: Dizem que vai chover\n### Predicado\nÉ o grupo verbal: o verbo e o que ele traz consigo.\n### Vocativo\nChama alguém e leva **vírgula**: Ana, fecha a porta.\n## Funções dentro do grupo verbal (p. 269-271)\n| Função | Pergunta ou teste | Exemplo |\n|---|---|---|\n| Complemento direto | o quê? quem? Troca-se por o, a, os, as | Vi **o filme** |\n| Complemento indireto | a quem? Troca-se por lhe, lhes | Liguei **à mãe** |\n| Complemento oblíquo | o verbo exige-o e não se troca por o nem lhe | Moro **em Évora** |\n| Agente da passiva | por quem? só na passiva | Foi lido **pela Ana** |\n| Predicativo do sujeito | vem com verbo copulativo | Ela é **alta** |\n| Predicativo do complemento direto | diz algo do complemento direto | Acho o filme **bom** |\n| Modificador do grupo verbal | pode tirar-se | Vi o filme **ontem** |\n### Oblíquo ou modificador? (p. 270-271)\nTira a expressão. Se a frase ficar estranha ou mudar de sentido, é **oblíquo**. Se continuar completa, é **modificador**.\n## Modificador do nome (p. 273)\n- **Restritivo**: limita, sem vírgulas. «Os alunos **do 8.º ano** saíram.»\n- **Apositivo**: acrescenta, com vírgulas. «A Rita, **minha prima**, saiu.»\n## Tipos de frase (p. 274)\nDeclarativa, interrogativa, exclamativa e imperativa. Cada uma pode ser afirmativa ou negativa.\n## Frase ativa e passiva (p. 275)\n| | Ativa | Passiva |\n|---|---|---|\n| Frase | A Ana leu o livro. | O livro foi lido pela Ana. |\n| A Ana | sujeito | agente da passiva |\n| o livro | complemento direto | sujeito |\n- O verbo **ser** fica no mesmo tempo do verbo da ativa: lê, é lido; leu, foi lido; lerá, será lido\n- O particípio concorda com o sujeito: as cartas foram **lidas**\n## Exprimir opinião e assumir compromissos (p. 276)\n- Opinião: na minha opinião, a meu ver, penso que, acredito que\n- Compromisso: prometo, comprometo-me a, ou o futuro na 1.ª pessoa (Entregarei amanhã)",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«A avó telefonou ao Pedro.» Que função tem «ao Pedro»?",
+    "opcoes": [
+     "Complemento indireto",
+     "Complemento direto",
+     "Complemento oblíquo",
+     "Sujeito"
+    ],
+    "certa": 0,
+    "explicacao": "Troca-se por lhe: telefonou-lhe.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«O João mora em Sintra.» Que função tem «em Sintra»?",
+    "opcoes": [
+     "Modificador do grupo verbal",
+     "Complemento oblíquo",
+     "Complemento indireto",
+     "Predicativo do sujeito"
+    ],
+    "certa": 1,
+    "explicacao": "Sem ele a frase fica incompleta: o verbo morar exige-o.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Li o livro na praia.» Que função tem «na praia»?",
+    "opcoes": [
+     "Complemento oblíquo",
+     "Complemento direto",
+     "Modificador do grupo verbal",
+     "Modificador do nome"
+    ],
+    "certa": 2,
+    "explicacao": "Pode tirar-se: Li o livro.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Consideram o aluno responsável.» Que função tem «responsável»?",
+    "opcoes": [
+     "Predicativo do sujeito",
+     "Modificador do nome",
+     "Complemento indireto",
+     "Predicativo do complemento direto"
+    ],
+    "certa": 3,
+    "explicacao": "Diz algo sobre «o aluno», que é complemento direto.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Dizem que a escola fecha mais cedo.» Que tipo de sujeito tem «dizem»?",
+    "opcoes": [
+     "Indeterminado",
+     "Subentendido",
+     "Composto",
+     "Simples"
+    ],
+    "certa": 0,
+    "explicacao": "Não se sabe quem diz."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Rita, traz o caderno.» Que função tem «Rita»?",
+    "opcoes": [
+     "Sujeito",
+     "Vocativo",
+     "Complemento direto",
+     "Modificador apositivo"
+    ],
+    "certa": 1,
+    "explicacao": "Chama alguém e separa-se por vírgula.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Passa para a passiva: «O júri escolherá o vencedor.»",
+    "opcoes": [
+     "O vencedor foi escolhido pelo júri.",
+     "O vencedor é escolhido pelo júri.",
+     "O vencedor será escolhido pelo júri.",
+     "O júri será escolhido pelo vencedor."
+    ],
+    "certa": 2,
+    "explicacao": "O verbo ser fica no futuro, como na ativa.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Passa para a ativa: «As janelas tinham sido fechadas pelo porteiro.»",
+    "opcoes": [
+     "O porteiro fechou as janelas.",
+     "O porteiro fechava as janelas.",
+     "As janelas tinham fechado o porteiro.",
+     "O porteiro tinha fechado as janelas."
+    ],
+    "certa": 3,
+    "explicacao": "Mantém-se o mais-que-perfeito composto."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Em que frase há um modificador apositivo do nome?",
+    "opcoes": [
+     "O Tejo, o maior rio da Península, desagua em Lisboa.",
+     "O rio que passa em Lisboa é o Tejo.",
+     "O rio largo é bonito.",
+     "O rio Tejo está calmo."
+    ],
+    "certa": 0,
+    "explicacao": "Vem entre vírgulas e só acrescenta informação."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Como se formou a palavra «infeliz»?",
+    "opcoes": [
+     "Por sufixação",
+     "Por prefixação",
+     "Por composição",
+     "Por derivação não afixal"
+    ],
+    "certa": 1,
+    "explicacao": "In- + feliz."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Como se formou «o abraço», a partir de «abraçar»?",
+    "opcoes": [
+     "Sufixação",
+     "Prefixação",
+     "Derivação não afixal",
+     "Composição"
+    ],
+    "certa": 2,
+    "explicacao": "Do verbo tira-se um nome sem juntar afixos."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Flor» em relação a «rosa» é um:",
+    "opcoes": [
+     "hipónimo",
+     "merónimo",
+     "holónimo",
+     "hiperónimo"
+    ],
+    "certa": 3,
+    "explicacao": "É o termo mais geral.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Pétala» em relação a «flor» é um:",
+    "opcoes": [
+     "merónimo",
+     "hipónimo",
+     "holónimo",
+     "sinónimo"
+    ],
+    "certa": 0,
+    "explicacao": "É uma parte do todo."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "O complemento direto pode substituir-se por «lhe».",
+    "certa": false,
+    "explicacao": "Falso: por o, a, os, as. «Lhe» substitui o complemento indireto.",
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 2,
+    "p": "Liga a expressão entre aspas à função sintática.",
+    "pares": [
+     [
+      "Comprei «um gelado».",
+      "complemento direto"
+     ],
+     [
+      "Escrevi «ao Rui».",
+      "complemento indireto"
+     ],
+     [
+      "Preciso «de ajuda».",
+      "complemento oblíquo"
+     ],
+     [
+      "Ele parece «triste».",
+      "predicativo do sujeito"
+     ],
+     [
+      "Saiu «ontem».",
+      "modificador do grupo verbal"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga o radical ao significado.",
+    "pares": [
+     [
+      "bio",
+      "vida"
+     ],
+     [
+      "geo",
+      "terra"
+     ],
+     [
+      "crono",
+      "tempo"
+     ],
+     [
+      "hidro",
+      "água"
+     ],
+     [
+      "antropo",
+      "homem"
+     ]
+    ]
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Indica as funções sintáticas em: «Ontem, a Joana ofereceu um disco ao irmão.»",
+    "r": "Ontem: modificador do grupo verbal. A Joana: sujeito simples. Ofereceu um disco ao irmão (e ontem): predicado. Um disco: complemento direto. Ao irmão: complemento indireto.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Explica como distingues complemento oblíquo de modificador, com um exemplo de cada.",
+    "r": "Retira-se a expressão. «Vou a Braga»: sem «a Braga» falta informação que o verbo exige, por isso é oblíquo. «Vi o jogo em casa»: sem «em casa» a frase continua completa, por isso é modificador."
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "11. Gramática: frase complexa e discurso indireto",
+  "disciplina": "Português",
+  "tema": "GPS · p. 276-283",
+  "materia": "## Frase simples e complexa (p. 276)\nConta os verbos principais ou copulativos: **um** = simples; **dois ou mais** = complexa. Um tempo composto (tinha lido) conta como um só.\n## Coordenação (p. 276-277)\nAs orações estão ao mesmo nível.\n| Coordenada | Ideia | Conjunção |\n|---|---|---|\n| Copulativa | adição | e, nem |\n| Adversativa | oposição | mas |\n| Disjuntiva | alternativa | ou |\n| Conclusiva | conclusão | logo |\n| Explicativa | explicação | pois |\n- Com conjunção: **sindética**. Sem conjunção, só com vírgula: **assindética**\n- A oração com conjunção coordenativa **não pode passar para o início** da frase\n## Subordinação (p. 278)\nUma oração depende de outra. Há três tipos.\n| Tipo | Comporta-se como | Função |\n|---|---|---|\n| Adverbial | um advérbio | modificador do grupo verbal |\n| Adjetiva | um adjetivo | modificador do nome |\n| Substantiva | um nome | sujeito, complemento direto ou oblíquo |\n### Subordinadas adverbiais (p. 261, 279)\n| Oração | Ideia | Conjunções | Exemplo |\n|---|---|---|---|\n| Temporal | tempo | quando, enquanto, logo que | Saí **quando chegaste** |\n| Causal | causa | porque, como, já que | Fiquei **porque chovia** |\n| Final | objetivo | para que, para, a fim de | Estudo **para passar** |\n| Condicional | condição | se, caso, a não ser que | Vou **se puder** |\n| Concessiva | obstáculo que não impede | embora, ainda que, apesar de | Fui, **embora chovesse** |\n| Comparativa | comparação | como, do que | É mais alto **do que eu** |\n| Consecutiva | consequência | que (depois de tão, tanto) | Riu tanto **que chorou** |\n- Concessivas, comparativas e consecutivas são **matéria nova** do 8.º ano\n- Comparativas e consecutivas, em geral, não mudam de lugar na frase\n- **Embora** e **ainda que** pedem conjuntivo; **apesar de** pede infinitivo\n### Causa ou consequência? (p. 167)\n«Estava tão cansado que adormeci»: a consecutiva mostra o **resultado**. «Adormeci porque estava cansado»: a causal mostra o **motivo**.\n### Adversativa ou concessiva? (p. 167)\n«Chovia, **mas** saí» é coordenada. «**Embora** chovesse, saí» é subordinada e pode ir para o início.\n## Subordinadas adjetivas relativas (p. 103, 280)\nReferem-se a um nome anterior, o **antecedente**. Começam por que, quem, o qual, cujo, onde.\n- **Restritiva**: sem vírgulas, limita. «Os alunos **que estudaram** passaram.» (só esses)\n- **Explicativa**: com vírgulas, acrescenta. «Os alunos, **que estudaram**, passaram.» (todos)\n## Subordinadas substantivas completivas (p. 144-145, 280)\nCompletam o verbo. Começam por que, se, para. Teste: troca a oração por **isso**.\n| Frase | Teste | Função |\n|---|---|---|\n| Sei **que vens** | Sei isso | complemento direto |\n| Preciso **de que venhas** | Preciso disso | complemento oblíquo |\n| Convém **que venhas** | Isso convém | sujeito |\n### Os vários «que»\n- **Relativo**: tem um nome antes e troca-se por «o qual». O livro **que** li\n- **Completivo**: a oração troca-se por «isso». Disse **que** vinha\n- **Consecutivo**: há tão ou tanto antes. Tão alto **que** bateu no teto\n- **Comparativo**: há mais ou menos antes. Mais alto **que** eu\n## Discurso direto e indireto (p. 179, 282-283)\n| Direto | Indireto |\n|---|---|\n| 1.ª e 2.ª pessoa | 3.ª pessoa |\n| presente | pretérito imperfeito |\n| pretérito perfeito | mais-que-perfeito |\n| futuro | condicional |\n| imperativo | conjuntivo ou infinitivo |\n| este, isto | aquele, aquilo |\n| aqui, cá | ali, lá |\n| hoje, agora | naquele dia, naquele momento |\n| ontem | na véspera, no dia anterior |\n| amanhã | no dia seguinte |\n| vocativo | complemento indireto |\n- Exemplo: — Ana, estou aqui! — disse o Rui. O Rui disse **à Ana** que **estava ali**.\n- Verbos introdutores: perguntar, responder, pedir, ordenar, sugerir, confessar",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Quando tocou, saímos.» Que oração é «Quando tocou»?",
+    "opcoes": [
+     "Subordinada adverbial temporal",
+     "Subordinada adverbial causal",
+     "Coordenada copulativa",
+     "Subordinada adverbial condicional"
+    ],
+    "certa": 0,
+    "explicacao": "Indica o momento.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Embora estivesse frio, fomos à praia.» Que oração é «Embora estivesse frio»?",
+    "opcoes": [
+     "Coordenada adversativa",
+     "Subordinada adverbial concessiva",
+     "Subordinada adverbial causal",
+     "Subordinada adverbial condicional"
+    ],
+    "certa": 1,
+    "explicacao": "É um obstáculo que não impede a ação.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Falou tão baixo que ninguém ouviu.» Que oração é «que ninguém ouviu»?",
+    "opcoes": [
+     "Subordinada adverbial comparativa",
+     "Subordinada adjetiva relativa",
+     "Subordinada adverbial consecutiva",
+     "Subordinada substantiva completiva"
+    ],
+    "certa": 2,
+    "explicacao": "Mostra a consequência de falar tão baixo.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«O filme que vimos era longo.» Que oração é «que vimos»?",
+    "opcoes": [
+     "Adjetiva relativa explicativa",
+     "Substantiva completiva",
+     "Adverbial consecutiva",
+     "Adjetiva relativa restritiva"
+    ],
+    "certa": 3,
+    "explicacao": "Não tem vírgulas e diz de que filme se trata.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Espero que venhas.» Que função tem a oração «que venhas»?",
+    "opcoes": [
+     "Complemento direto",
+     "Sujeito",
+     "Complemento oblíquo",
+     "Modificador do nome"
+    ],
+    "certa": 0,
+    "explicacao": "Espero isso.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "«É importante que descanses.» Que função tem a oração «que descanses»?",
+    "opcoes": [
+     "Complemento direto",
+     "Sujeito",
+     "Predicativo do sujeito",
+     "Modificador do grupo verbal"
+    ],
+    "certa": 1,
+    "explicacao": "Isso é importante.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "«Insistiu em que ficássemos.» Que função tem a oração subordinada?",
+    "opcoes": [
+     "Complemento direto",
+     "Complemento indireto",
+     "Complemento oblíquo",
+     "Sujeito"
+    ],
+    "certa": 2,
+    "explicacao": "Insistiu nisso."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Que diferença faz pôr vírgulas em «Os alunos(,) que chegaram tarde(,) ficaram de pé»?",
+    "opcoes": [
+     "Nenhuma, as vírgulas são opcionais",
+     "Com vírgulas, só alguns ficaram de pé",
+     "Sem vírgulas, a frase está errada",
+     "Com vírgulas, todos chegaram tarde e ficaram de pé"
+    ],
+    "certa": 3,
+    "explicacao": "Com vírgulas é explicativa; sem vírgulas é restritiva.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Cheguei, sentei-me, comecei a ler.» Que tipo de coordenação há?",
+    "opcoes": [
+     "Assindética",
+     "Sindética",
+     "Adversativa",
+     "Disjuntiva"
+    ],
+    "certa": 0,
+    "explicacao": "As orações não têm conjunção."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Passa para indireto: — Amanhã vou ao médico — disse a Rita.",
+    "opcoes": [
+     "A Rita disse que vai ao médico amanhã.",
+     "A Rita disse que ia ao médico no dia seguinte.",
+     "A Rita disse que fora ao médico na véspera.",
+     "A Rita disse que fosse ao médico no dia seguinte."
+    ],
+    "certa": 1,
+    "explicacao": "Presente passa a imperfeito; amanhã passa a no dia seguinte.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 3,
+    "p": "Passa para indireto: — Já acabei o trabalho — afirmou o Luís.",
+    "opcoes": [
+     "O Luís afirmou que já acabava o trabalho.",
+     "O Luís afirmou que já acabaria o trabalho.",
+     "O Luís afirmou que já tinha acabado o trabalho.",
+     "O Luís afirmou que já acabasse o trabalho."
+    ],
+    "certa": 2,
+    "explicacao": "Pretérito perfeito passa a mais-que-perfeito."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "«Tenho estudado muito.» é uma frase complexa.",
+    "certa": false,
+    "explicacao": "Falso: «tenho estudado» é um só verbo principal com auxiliar."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "A oração «mas não consegui» pode passar para o início da frase «Tentei, mas não consegui».",
+    "certa": false,
+    "explicacao": "Falso: as coordenadas introduzidas por conjunção não mudam de lugar."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Não sei se ele vem.» Que oração é «se ele vem»?",
+    "opcoes": [
+     "Adverbial condicional",
+     "Substantiva completiva",
+     "Adjetiva relativa",
+     "Adverbial causal"
+    ],
+    "certa": 1,
+    "explicacao": "Não sei isso. Aqui «se» não exprime condição."
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga a conjunção à ideia que exprime.",
+    "pares": [
+     [
+      "embora",
+      "concessão"
+     ],
+     [
+      "se",
+      "condição"
+     ],
+     [
+      "porque",
+      "causa"
+     ],
+     [
+      "para que",
+      "finalidade"
+     ],
+     [
+      "logo que",
+      "tempo"
+     ],
+     [
+      "do que",
+      "comparação"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 3,
+    "p": "Liga cada «que» ao seu valor.",
+    "pares": [
+     [
+      "Comprei o jogo que querias.",
+      "relativo"
+     ],
+     [
+      "Acho que tens razão.",
+      "completivo"
+     ],
+     [
+      "Comi tanto que enjoei.",
+      "consecutivo"
+     ],
+     [
+      "Ela corre mais que eu.",
+      "comparativo"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Junta com uma concessiva e depois com uma adversativa: «Estava cansado. Fui treinar.»",
+    "r": "Concessiva: Embora estivesse cansado, fui treinar. Adversativa: Estava cansado, mas fui treinar.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Passa para discurso indireto: — Pedro, ajuda-me aqui, porque ontem não acabei isto! — pediu a mãe.",
+    "r": "A mãe pediu ao Pedro que a ajudasse ali, porque na véspera não tinha acabado aquilo.",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "12. Recursos expressivos, pontuação e escrita",
+  "disciplina": "Português",
+  "tema": "GPS · p. 226-230, 284-285, 296",
+  "materia": "## Recursos expressivos (p. 284-285)\n| Recurso | O que é | Exemplo |\n|---|---|---|\n| Anáfora | repetir no início de versos ou frases | Quero sol, quero mar, quero férias |\n| Antítese | opor ideias | Rir por fora e chorar por dentro |\n| Comparação | aproximar com «como», «parece» | Rápido como um raio |\n| Enumeração | lista | Levei livros, canetas e mapas |\n| Hipérbole | exagero | Já te disse mil vezes |\n| Metáfora | aproximar sem «como» | Ele é um raio |\n| Onomatopeia | imitar um som | O relógio fazia tiquetaque |\n| Personificação | dar traços humanos | O vento sussurrava |\n| Pleonasmo | repetir a mesma ideia | Subir para cima |\n### Comparação ou metáfora?\nSe há **como**, **parece** ou **tal qual**, é comparação. Se diz que uma coisa **é** a outra, é metáfora.\n### Num teste\nNão basta dar o nome. Diz também o **efeito**: o que o recurso mostra ou faz sentir.\n## Pontuação (p. 228-229)\n- **Ponto**: fim de frase. **Reticências**: hesitação ou interrupção\n- **Dois pontos**: antes de fala, lista ou explicação\n- **Ponto e vírgula**: separa orações ou itens de uma lista longa\n- **Travessão**: fala de personagem ou comentário intercalado\n- **Aspas**: citações, títulos, palavras estrangeiras. **[...]**: corte num texto\n### Vírgula: quando usar (p. 229)\n- Numa enumeração\n- Para separar o **vocativo**\n- Para isolar o **modificador apositivo**\n- Antes de **mas**\n- Quando a subordinada adverbial vem **antes** da principal\n- Para isolar expressões intercaladas (sem dúvida, por exemplo)\n### Vírgula: quando nunca usar (p. 229)\n- Entre o **sujeito** e o **predicado**\n- Entre o **verbo** e os seus **complementos**\n## Variação do português (p. 226-227)\n- **Geográfica**: europeia, brasileira, africanas\n- **Social**: depende da idade, da profissão, da escolaridade ou do grupo\n- **Registo**: mais formal ou mais informal, conforme a situação e a pessoa com quem falamos\n## Escrever um bom texto (p. 296)\n- **Antes**: faz um plano com as ideias por ordem\n- **Durante**: um parágrafo por ideia, conectores, atenção à ortografia\n- **Depois**: relê e corrige\n### Conectores úteis\n| Para | Usa |\n|---|---|\n| Começar | em primeiro lugar, antes de mais |\n| Juntar | além disso, também |\n| Opor | no entanto, contudo, porém |\n| Dar exemplo | por exemplo, como |\n| Concluir | em suma, portanto, por fim |\n## Apresentação oral (p. 296)\nEnsaia em voz alta, olha para o público, fala devagar e prepara-te para perguntas.",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«O mar cantava baixinho.» Que recurso é este?",
+    "opcoes": [
+     "Personificação",
+     "Comparação",
+     "Pleonasmo",
+     "Anáfora"
+    ],
+    "certa": 0,
+    "explicacao": "O mar faz uma ação humana.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Tenho um milhão de trabalhos de casa.» Que recurso é este?",
+    "opcoes": [
+     "Metáfora",
+     "Hipérbole",
+     "Antítese",
+     "Enumeração"
+    ],
+    "certa": 1,
+    "explicacao": "É um exagero para dar ênfase.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Os teus olhos são duas estrelas.» Que recurso é este?",
+    "opcoes": [
+     "Comparação",
+     "Personificação",
+     "Metáfora",
+     "Hipérbole"
+    ],
+    "certa": 2,
+    "explicacao": "Não há palavra de comparação.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Era forte como um touro.» Que recurso é este?",
+    "opcoes": [
+     "Metáfora",
+     "Antítese",
+     "Onomatopeia",
+     "Comparação"
+    ],
+    "certa": 3,
+    "explicacao": "A palavra «como» faz a ligação."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Estou contigo e estou só.» Que recurso é este?",
+    "opcoes": [
+     "Antítese",
+     "Pleonasmo",
+     "Enumeração",
+     "Comparação"
+    ],
+    "certa": 0,
+    "explicacao": "Opõe duas ideias.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Entrou para dentro de casa.» Que recurso é este?",
+    "opcoes": [
+     "Anáfora",
+     "Pleonasmo",
+     "Hipérbole",
+     "Metáfora"
+    ],
+    "certa": 1,
+    "explicacao": "Repete uma ideia que já estava no verbo."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Como se chama a repetição de uma palavra no início de vários versos?",
+    "opcoes": [
+     "Onomatopeia",
+     "Enumeração",
+     "Anáfora",
+     "Pleonasmo"
+    ],
+    "certa": 2,
+    "explicacao": "Dá ritmo e reforça uma ideia.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual das frases tem a vírgula bem colocada?",
+    "opcoes": [
+     "O meu primo Rui, chegou.",
+     "Comprei, um livro.",
+     "Os alunos do 8.º B, ganharam.",
+     "Mãe, posso sair?"
+    ],
+    "certa": 3,
+    "explicacao": "O vocativo separa-se por vírgula. Nunca se separa o sujeito do predicado.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Porque há vírgula em «Quando cheguei, já dormiam»?",
+    "opcoes": [
+     "A oração subordinada vem antes da principal",
+     "Separa o sujeito do predicado",
+     "É uma enumeração",
+     "Isola um vocativo"
+    ],
+    "certa": 0,
+    "explicacao": "Se a ordem se inverter, a vírgula deixa de ser precisa."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Para que servem os parênteses retos com reticências, [...]?",
+    "opcoes": [
+     "Indicar surpresa",
+     "Mostrar que se cortou parte do texto",
+     "Introduzir uma fala",
+     "Marcar uma palavra estrangeira"
+    ],
+    "certa": 1,
+    "explicacao": "Usam-se nas citações."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Um médico fala de forma diferente com um colega e com um doente. Que variação é esta?",
+    "opcoes": [
+     "Geográfica",
+     "Histórica",
+     "Social e de registo",
+     "Ortográfica"
+    ],
+    "certa": 2,
+    "explicacao": "Muda conforme o grupo e a situação."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Que conector exprime oposição?",
+    "opcoes": [
+     "Além disso",
+     "Por exemplo",
+     "Portanto",
+     "No entanto"
+    ],
+    "certa": 3,
+    "explicacao": "Além disso junta; portanto conclui."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 1,
+    "p": "«Rápido como o vento» é uma metáfora.",
+    "certa": false,
+    "explicacao": "Falso: tem «como», por isso é comparação."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "Pode usar-se vírgula entre o sujeito e o predicado quando o sujeito é longo.",
+    "certa": false,
+    "explicacao": "Falso: nunca, por mais longo que seja o sujeito.",
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 1,
+    "p": "Liga cada expressão ao recurso.",
+    "pares": [
+     [
+      "O sino fez dlim-dlão.",
+      "onomatopeia"
+     ],
+     [
+      "A lua sorriu.",
+      "personificação"
+     ],
+     [
+      "Chorei rios de lágrimas.",
+      "hipérbole"
+     ],
+     [
+      "Doce e amargo ao mesmo tempo.",
+      "antítese"
+     ],
+     [
+      "Vi gatos, cães, patos e galinhas.",
+      "enumeração"
+     ]
+    ],
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Identifica o recurso e explica o efeito: «A casa dormia, cansada do dia.»",
+    "r": "É uma personificação: a casa dorme e cansa-se como uma pessoa. Transmite o silêncio e a calma do fim do dia e aproxima a casa de quem lá vive.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Coloca as vírgulas e justifica cada uma: «Embora chovesse a Marta a minha vizinha saiu mas voltou logo.»",
+    "r": "Embora chovesse, a Marta, a minha vizinha, saiu, mas voltou logo. A primeira separa a subordinada que vem antes; as duas seguintes isolam o modificador apositivo; a última vem antes de «mas».",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
+ },
+ {
+  "titulo": "13. O meu caderno: o que já demos e o que treinar",
+  "disciplina": "Português",
+  "tema": "1.º período 2026/27 · lições 2 a 54",
+  "materia": "## O que já demos nas aulas\n| Data | Lição | Matéria | Manual |\n|---|---|---|---|\n| 10/9 | 2 e 3 | Podcast sobre o regresso às aulas; avaliação diagnóstica | |\n| 15/9 | 4 e 5 | Diagnóstico: Portugal e o mar | (p. 14-15) |\n| 16/9 | 6 | Diagnóstico: poema sobre a onda | (p. 16) |\n| 17/9 | 7 e 8 | Diagnóstico: reportagem; conclusão | (p. 17) |\n| 22/9 | 9 e 10 | Notícia; início da entrevista | (p. 20-22) |\n| 23/9 | 11 | Entrevista; tipos de frase | (p. 22-23) |\n| 24/9 | 12 e 13 | Tipos de frase; escrita de entrevista; reportagem | (p. 23-24) |\n| 29/9 | 14 e 15 | Reportagem; nome e adjetivo | (p. 24-26) |\n| 30/9 | 16 | Reportagem; nome e adjetivo | (p. 26) |\n| 1/10 | 17 e 18 | Nome e adjetivo; oralidade | (p. 27, 233, 236) |\n| 6/10 | 19 e 20 | Nome e adjetivo; capítulo «Sons» da obra Fantasmas | |\n| 7/10 | 21 | «Sons»; escrita de uma crónica | |\n| 8/10 | 22 e 23 | Questão de aula: nomes e adjetivos; crónica | |\n| 15/10 | 27 e 28 | Texto de opinião; quantificador | (p. 30-33) |\n| 20/10 | | Comentário de imagem | (p. 33) |\n| 21/10 | 31 | Comentário de imagem; passagem de nível | (p. 33-34) |\n| 22/10 | 32 e 33 | Passagem de nível; guião de entrevista; texto narrativo | (p. 34-35) |\n| 27/10 | 34 e 35 | Texto narrativo; «Saga» | (p. 70, 290-291) |\n| 4/11 | 38 | «Saga» | (p. 72-73, 79) |\n| 10/11 | 41 e 42 | «Saga»: roteiro de leitura | (p. 75-76) |\n| 12/11 | 43 e 44 | «Saga»; advérbio e preposição | (p. 77, 80) |\n| 17/11 | 45 e 46 | Correção da ficha de avaliação; «Saga» | |\n| 19/11 | 48 e 49 | «Natal», de Miguel Torga | (p. 81-84) |\n| 24/11 | 50 e 51 | Variedade social; interjeição; indicativo e conjuntivo | (p. 85-86, 259) |\n| 25/11 | 52 | Indicativo e conjuntivo; passagem de nível | (p. 86-88) |\n| 26/11 | 53 e 54 | Indicativo e conjuntivo; conclusão da passagem de nível | (p. 87-88) |\n| Férias | TPC | Biografia de Vieira da Silva; pronome | (p. 39-40) |\n## Apontamentos que não estão no manual\n### Banda desenhada\n- **Vinheta**: cada quadrado. **Tira**: uma fila de vinhetas. **Prancha**: a página inteira\n### Crónica\n- Texto curto e pessoal que parte de um acontecimento do dia a dia e faz pensar ou sorrir\n- Tem marcas de quem escreve (1.ª pessoa, opinião) e linguagem próxima da conversa\n## Pontos a treinar\n### Classes que se confundem (p. 256-257, 260)\n- **Mas** é conjunção, não é advérbio. **Contudo** é advérbio\n- Advérbios de tempo: agora, ontem, brevemente. De modo: rapidamente, subitamente\n### Superlativo absoluto: analítico ou sintético? (p. 235)\n- **Analítico**: com muito (muito amável)\n- **Sintético**: numa só palavra (amabilíssimo)\n### Plural em -ão (p. 231)\n- -ões: leão, leões. -ães: pão, pães. -ãos: **cidadão, cidadãos**; mão, mãos\n- Alguns aceitam mais do que um: aldeãos, aldeões, aldeães\n### Plural do adjetivo composto (p. 234-235)\n- Vai só o segundo para o plural e concorda com o nome: blusas **verde-claras**\n- Se o segundo termo for um nome, não muda: blusas **verde-água**\n### Tempos compostos do conjuntivo (p. 86)\n- Perfeito: que eu **tenha** corrido. Mais-que-perfeito: se eu **tivesse** corrido. Futuro: quando eu **tiver** corrido\n- «Tinha corrido» é indicativo\n### Facto ou opinião (p. 32, 34)\n- Procura a palavra que julga: bom, brilhante, com razão, infelizmente\n### Tipo de frase (p. 23, 274)\n- Numa entrevista, as perguntas são interrogativas; as respostas são sobretudo **declarativas**\n### Ler bem a pergunta\n- Sublinha a palavra que manda (qual, idade, quem, porquê) antes de responder\n## Erros de escrita a vigiar\n| Errado | Certo | Porquê |\n|---|---|---|\n| à muitos anos | **há** muitos anos | tempo passado: verbo haver |\n| se eu caminhace | se eu caminha**sse** | imperfeito do conjuntivo leva -sse |\n| se não escreve-se | se não escreve**sse** | uma só palavra |\n| iperbole | **hipérbole** | com h e acento |\n| nessessário | ne**c**e**ss**ário | c e depois ss |\n| atraz | atrá**s** | com s e acento |\n| destaques (um lugar de) | um lugar de **destaque** | singular |",
+  "perguntas": [
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Quis sair, mas chovia.» Que classe é «mas»?",
+    "opcoes": [
+     "Conjunção coordenativa adversativa",
+     "Advérbio conectivo",
+     "Preposição",
+     "Advérbio de negação"
+    ],
+    "certa": 0,
+    "explicacao": "Contudo e porém é que são advérbios conectivos.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que valor tem o advérbio em «Ele respondeu rapidamente»?",
+    "opcoes": [
+     "Tempo",
+     "Modo",
+     "Lugar",
+     "Dúvida"
+    ],
+    "certa": 1,
+    "explicacao": "Diz como respondeu.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que valor tem o advérbio em «Voltarei brevemente»?",
+    "opcoes": [
+     "Modo",
+     "Quantidade",
+     "Tempo",
+     "Afirmação"
+    ],
+    "certa": 2,
+    "explicacao": "Diz quando volta."
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é o superlativo absoluto sintético de «agradável»?",
+    "opcoes": [
+     "Muito agradável",
+     "O mais agradável",
+     "Agradavelíssimo",
+     "Agradabilíssimo"
+    ],
+    "certa": 3,
+    "explicacao": "Adjetivos em -vel fazem -bilíssimo. «Muito agradável» é analítico.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual é o plural de «cidadão»?",
+    "opcoes": [
+     "Cidadãos",
+     "Cidadões",
+     "Cidadães",
+     "Cidadãoes"
+    ],
+    "certa": 0,
+    "explicacao": "É dos que fazem -ãos, como mão e irmão.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "Qual está certo?",
+    "opcoes": [
+     "Saias azuis-escuras",
+     "Saias azul-escuras",
+     "Saias azuis-escuro",
+     "Saias-azul-escuras"
+    ],
+    "certa": 1,
+    "explicacao": "No adjetivo composto só o segundo termo varia.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Espero que ele ___ o comboio a tempo.» Pretérito perfeito composto do conjuntivo de apanhar:",
+    "opcoes": [
+     "tinha apanhado",
+     "tivesse apanhado",
+     "tenha apanhado",
+     "tem apanhado"
+    ],
+    "certa": 2,
+    "explicacao": "Que ele tenha apanhado.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Se tu ___ mais cedo, tinhas visto o golo.» Mais-que-perfeito composto do conjuntivo de chegar:",
+    "opcoes": [
+     "tinhas chegado",
+     "tenhas chegado",
+     "tiveres chegado",
+     "tivesses chegado"
+    ],
+    "certa": 3,
+    "explicacao": "«Tinhas chegado» é indicativo.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Quando nós ___ o jogo, vamos lanchar.» Futuro composto do conjuntivo de acabar:",
+    "opcoes": [
+     "tivermos acabado",
+     "tivéssemos acabado",
+     "tenhamos acabado",
+     "teremos acabado"
+    ],
+    "certa": 0,
+    "explicacao": "Quando nós tivermos acabado.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 2,
+    "p": "«Os alunos protestaram, e bem.» O que é opinião?",
+    "opcoes": [
+     "Os alunos",
+     "e bem",
+     "protestaram",
+     "os alunos protestaram"
+    ],
+    "certa": 1,
+    "explicacao": "«E bem» julga o que aconteceu; o resto é um facto.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Que tipo de frase domina nas respostas de um entrevistado?",
+    "opcoes": [
+     "Interrogativa",
+     "Imperativa",
+     "Declarativa",
+     "Exclamativa"
+    ],
+    "certa": 2,
+    "explicacao": "Dá informações. Quem pergunta é o entrevistador.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Moro aqui ___ dez anos.»",
+    "opcoes": [
+     "à",
+     "á",
+     "a",
+     "há"
+    ],
+    "certa": 3,
+    "explicacao": "Tempo decorrido: verbo haver.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "«Se eu ___ um livro, seria de aventuras.»",
+    "opcoes": [
+     "escrevesse",
+     "escreve-se",
+     "escrevece",
+     "escrevê-se"
+    ],
+    "certa": 0,
+    "explicacao": "Imperfeito do conjuntivo: uma só palavra, com ss.",
+    "final": true
+   },
+   {
+    "tipo": "escolha",
+    "nivel": 1,
+    "p": "Na BD, como se chama a página inteira?",
+    "opcoes": [
+     "Tira",
+     "Prancha",
+     "Vinheta",
+     "Balão"
+    ],
+    "certa": 1,
+    "explicacao": "Tira é uma fila; vinheta é cada quadrado."
+   },
+   {
+    "tipo": "vf",
+    "nivel": 2,
+    "p": "«Tinha corrido» é um tempo do modo conjuntivo.",
+    "certa": false,
+    "explicacao": "Falso: é mais-que-perfeito composto do indicativo. No conjuntivo é «tivesse corrido».",
+    "final": true
+   },
+   {
+    "tipo": "ligar",
+    "nivel": 2,
+    "p": "Liga o adjetivo ao superlativo absoluto sintético.",
+    "pares": [
+     [
+      "amável",
+      "amabilíssimo"
+     ],
+     [
+      "simples",
+      "simplicíssimo"
+     ],
+     [
+      "feliz",
+      "felicíssimo"
+     ],
+     [
+      "bom",
+      "ótimo"
+     ],
+     [
+      "pequeno",
+      "mínimo"
+     ]
+    ]
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 2,
+    "p": "Reescreve no superlativo absoluto sintético: «A sopa era boa, o pão era fresco e os criados eram amáveis.»",
+    "r": "A sopa era ótima, o pão era fresquíssimo e os criados eram amabilíssimos.",
+    "final": true
+   },
+   {
+    "tipo": "escrita",
+    "nivel": 3,
+    "p": "Conjuga «estudar» na 1.ª pessoa do singular nos três tempos compostos do conjuntivo e faz uma frase com cada um.",
+    "r": "Que eu tenha estudado: Duvidam que eu tenha estudado. Se eu tivesse estudado: Se eu tivesse estudado, sabia responder. Quando eu tiver estudado: Quando eu tiver estudado tudo, vou jogar.",
+    "final": true
+   }
+  ],
+  "origem": "manual O Mundo em Palavras 8"
  }
 ]
